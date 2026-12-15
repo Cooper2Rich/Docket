@@ -9,7 +9,7 @@ PRD means Project Resource Document; see [[project-context]] for its design-only
 - [[log|Activity log]] - Chronological record of ingests, queries, lint passes, automatic checkpoints, and schema changes.
 - [Documentation map](../docs/README.md) - Concern-based routes to the requirements, design contracts, and build instructions.
 - [Build guide](../BUILD.md) - Authoritative build entry point, source precedence, current release, and current implementation readiness.
-- [[repository-navigation|Repository navigation]] - Source tree, TypeScript tools, and Obsidian navigation.
+- [[repository-navigation|Repository navigation]] - Source tree, TypeScript tools, dependency checks, and Obsidian navigation.
 - [Release 1 Project Resource Document](../docs/releases/release-1.md) - Product scope, actors, design requirements, capability targets, and required outcomes; testing procedures are separate later engineering work.
 - [Repository and Module Map](../docs/architecture/repository-map.md) - Accepted application, domain-module, foundation-package, ownership, dependency, interface, adapter, and extraction topology.
 - [Executable Domain Contract](../docs/contracts/executable-contracts.md) - Authoritative module definitions and migrations, generated views, golden vectors, traceability, and compatible change rules.

@@ -12,10 +12,10 @@
     "@docket/contracts": "workspace:*",
     "@docket/identity-access": "workspace:*",
     "@docket/runtime": "workspace:*",
-    "fastify": "5.11.3"
+    "fastify": "5.12.9"
   },
   "devDependencies": {
     "@docket/testkit": "workspace:*",
-    "vitest": "4.1.11"
+    "vitest": "4.1.12"
   }
 }

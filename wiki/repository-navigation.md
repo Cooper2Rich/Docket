@@ -23,4 +23,6 @@ The September 9, 2026 reset removed the earlier implementation. The current work
 
 Node.js 24 runs the TypeScript commands in `tools/` directly. The root TypeScript configuration includes these commands, their tests, and the root tool settings. Run `pnpm check` to do a type check of the complete workspace.
 
+The repository security check blocks high and critical findings in the dependency audit. Run the full dependency audit to see findings of all severities.
+
 See [[build-readiness]] for implementation status. Use the [work graph](../docs/implementation/work-graph.yaml) to select the next release item.

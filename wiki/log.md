@@ -2183,3 +2183,7 @@ Completed the bounded local `R1-IDA-002-A` candidate: authoritative tab-scoped r
 ## [2026-12-15] checkpoint | TypeScript migration
 
 Converted the JavaScript tools, tests, and ESLint configuration to TypeScript. Node.js 24 runs the tools directly. The repository check includes the root TypeScript project. See [[repository-navigation]] for the paths and command.
+
+## [2026-12-15] checkpoint | Dependency security updates
+
+Updated direct and indirect dependencies to fix the findings in the dependency audit. The full audit reported zero findings. The patched Testcontainers release removes the vulnerable Glob dependency. The workspace lists two exact release-age exceptions for that release.
