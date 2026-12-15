@@ -17,8 +17,10 @@ Read [README.md](../README.md), [AGENTS.md](../AGENTS.md), [[index]], and [BUILD
 | Agent configuration | `.codex/config.toml` | Sol at high reasoning, coding subagents disabled. |
 | Superseded implementation evidence | `docs/archive/previous-build/` | Historical only; excluded from routine build discovery. |
 
-## Current implementation boundary
+## Implementation
 
-This is a specification-only repository after the September 9, 2026 reset. No application, test suite, generated contract tree, package manifest, dependency installation, or application command remains. The [module map](../docs/architecture/repository-map.md) describes future paths rather than existing code. [[build-readiness]] records the reset status; the [work graph](../docs/implementation/work-graph.yaml) is authoritative for item selection.
+The September 9, 2026 reset removed the earlier implementation. The current workspace contains the TypeScript applications in `apps/` and packages in `packages/`. See the [module map](../docs/architecture/repository-map.md) for their roles.
 
-Use repository-scoped searches over `docs/`, `wiki/`, and `CONTEXT.md`. Agent tooling remains outside Docket. Read historical reports only for an explicit history question. No reinstallation, scaffolding, test execution, deployment, or Ralph run is part of this cleanup.
+Node.js 24 runs the TypeScript commands in `tools/` directly. The root TypeScript configuration includes these commands, their tests, and the root tool settings. Run `pnpm check` to do a type check of the complete workspace.
+
+See [[build-readiness]] for implementation status. Use the [work graph](../docs/implementation/work-graph.yaml) to select the next release item.
