@@ -81,7 +81,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-001-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-001-a.mjs"
+        "suite": "tools/verification/suites/r1-cmp-001-a.ts"
       }
     },
     "R1-CMP-001-A/AC-02": {
@@ -130,7 +130,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-001-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-001-a.mjs"
+        "suite": "tools/verification/suites/r1-cmp-001-a.ts"
       }
     },
     "R1-CMP-001-A/AC-03": {
@@ -179,7 +179,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-001-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-001-a.mjs"
+        "suite": "tools/verification/suites/r1-cmp-001-a.ts"
       }
     },
     "R1-CMP-001-A/AC-04": {
@@ -228,7 +228,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-001-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-001-a.mjs"
+        "suite": "tools/verification/suites/r1-cmp-001-a.ts"
       }
     },
     "R1-CMP-001-B/AC-01": {
@@ -270,7 +270,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-001-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-001-b.mjs"
+        "suite": "tools/verification/suites/r1-cmp-001-b.ts"
       }
     },
     "R1-CMP-001-B/AC-02": {
@@ -312,7 +312,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-001-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-001-b.mjs"
+        "suite": "tools/verification/suites/r1-cmp-001-b.ts"
       }
     },
     "R1-CMP-001-B/AC-03": {
@@ -354,7 +354,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-001-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-001-b.mjs"
+        "suite": "tools/verification/suites/r1-cmp-001-b.ts"
       }
     },
     "R1-CMP-001-B/AC-04": {
@@ -396,7 +396,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-001-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-001-b.mjs"
+        "suite": "tools/verification/suites/r1-cmp-001-b.ts"
       }
     },
     "R1-CMP-001-C/AC-01": {
@@ -427,7 +427,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-001-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-001-c.mjs"
+        "suite": "tools/verification/suites/r1-cmp-001-c.ts"
       }
     },
     "R1-CMP-001-C/AC-02": {
@@ -458,7 +458,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-001-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-001-c.mjs"
+        "suite": "tools/verification/suites/r1-cmp-001-c.ts"
       }
     },
     "R1-CMP-001-C/AC-03": {
@@ -489,7 +489,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-001-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-001-c.mjs"
+        "suite": "tools/verification/suites/r1-cmp-001-c.ts"
       }
     },
     "R1-CMP-001-C/AC-04": {
@@ -520,7 +520,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-001-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-001-c.mjs"
+        "suite": "tools/verification/suites/r1-cmp-001-c.ts"
       }
     },
     "R1-CMP-001-D/AC-01": {
@@ -566,7 +566,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-001-D --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-001-d.mjs"
+        "suite": "tools/verification/suites/r1-cmp-001-d.ts"
       }
     },
     "R1-CMP-001-D/AC-02": {
@@ -612,7 +612,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-001-D --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-001-d.mjs"
+        "suite": "tools/verification/suites/r1-cmp-001-d.ts"
       }
     },
     "R1-CMP-001-D/AC-03": {
@@ -658,7 +658,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-001-D --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-001-d.mjs"
+        "suite": "tools/verification/suites/r1-cmp-001-d.ts"
       }
     },
     "R1-CMP-001-D/AC-04": {
@@ -704,7 +704,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-001-D --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-001-d.mjs"
+        "suite": "tools/verification/suites/r1-cmp-001-d.ts"
       }
     },
     "R1-CMP-001-E/AC-01": {
@@ -741,7 +741,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-001-E --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-001-e.mjs"
+        "suite": "tools/verification/suites/r1-cmp-001-e.ts"
       }
     },
     "R1-CMP-001-E/AC-02": {
@@ -778,7 +778,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-001-E --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-001-e.mjs"
+        "suite": "tools/verification/suites/r1-cmp-001-e.ts"
       }
     },
     "R1-CMP-001-E/AC-03": {
@@ -815,7 +815,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-001-E --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-001-e.mjs"
+        "suite": "tools/verification/suites/r1-cmp-001-e.ts"
       }
     },
     "R1-CMP-001-E/AC-04": {
@@ -852,7 +852,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-001-E --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-001-e.mjs"
+        "suite": "tools/verification/suites/r1-cmp-001-e.ts"
       }
     },
     "R1-CMP-002-A/AC-01": {
@@ -888,7 +888,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-002-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-002-a.mjs"
+        "suite": "tools/verification/suites/r1-cmp-002-a.ts"
       }
     },
     "R1-CMP-002-A/AC-02": {
@@ -924,7 +924,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-002-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-002-a.mjs"
+        "suite": "tools/verification/suites/r1-cmp-002-a.ts"
       }
     },
     "R1-CMP-002-A/AC-03": {
@@ -960,7 +960,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-002-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-002-a.mjs"
+        "suite": "tools/verification/suites/r1-cmp-002-a.ts"
       }
     },
     "R1-CMP-002-A/AC-04": {
@@ -996,7 +996,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-002-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-002-a.mjs"
+        "suite": "tools/verification/suites/r1-cmp-002-a.ts"
       }
     },
     "R1-CMP-002-B/AC-01": {
@@ -1048,7 +1048,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-002-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-002-b.mjs"
+        "suite": "tools/verification/suites/r1-cmp-002-b.ts"
       }
     },
     "R1-CMP-002-B/AC-02": {
@@ -1100,7 +1100,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-002-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-002-b.mjs"
+        "suite": "tools/verification/suites/r1-cmp-002-b.ts"
       }
     },
     "R1-CMP-002-B/AC-03": {
@@ -1152,7 +1152,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-002-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-002-b.mjs"
+        "suite": "tools/verification/suites/r1-cmp-002-b.ts"
       }
     },
     "R1-CMP-002-B/AC-04": {
@@ -1204,7 +1204,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-002-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-002-b.mjs"
+        "suite": "tools/verification/suites/r1-cmp-002-b.ts"
       }
     },
     "R1-CMP-002-C/AC-01": {
@@ -1251,7 +1251,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-002-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-002-c.mjs"
+        "suite": "tools/verification/suites/r1-cmp-002-c.ts"
       }
     },
     "R1-CMP-002-C/AC-02": {
@@ -1298,7 +1298,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-002-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-002-c.mjs"
+        "suite": "tools/verification/suites/r1-cmp-002-c.ts"
       }
     },
     "R1-CMP-002-C/AC-03": {
@@ -1345,7 +1345,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-002-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-002-c.mjs"
+        "suite": "tools/verification/suites/r1-cmp-002-c.ts"
       }
     },
     "R1-CMP-002-C/AC-04": {
@@ -1392,7 +1392,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-002-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-002-c.mjs"
+        "suite": "tools/verification/suites/r1-cmp-002-c.ts"
       }
     },
     "R1-CMP-002-D/AC-01": {
@@ -1433,7 +1433,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-002-D --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-002-d.mjs"
+        "suite": "tools/verification/suites/r1-cmp-002-d.ts"
       }
     },
     "R1-CMP-002-D/AC-02": {
@@ -1474,7 +1474,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-002-D --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-002-d.mjs"
+        "suite": "tools/verification/suites/r1-cmp-002-d.ts"
       }
     },
     "R1-CMP-002-D/AC-03": {
@@ -1515,7 +1515,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-002-D --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-002-d.mjs"
+        "suite": "tools/verification/suites/r1-cmp-002-d.ts"
       }
     },
     "R1-CMP-002-D/AC-04": {
@@ -1556,7 +1556,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-002-D --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-002-d.mjs"
+        "suite": "tools/verification/suites/r1-cmp-002-d.ts"
       }
     },
     "R1-CMP-002-E/AC-01": {
@@ -1583,7 +1583,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-002-E --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-002-e.mjs"
+        "suite": "tools/verification/suites/r1-cmp-002-e.ts"
       }
     },
     "R1-CMP-002-E/AC-02": {
@@ -1610,7 +1610,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-002-E --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-002-e.mjs"
+        "suite": "tools/verification/suites/r1-cmp-002-e.ts"
       }
     },
     "R1-CMP-002-E/AC-03": {
@@ -1637,7 +1637,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-002-E --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-002-e.mjs"
+        "suite": "tools/verification/suites/r1-cmp-002-e.ts"
       }
     },
     "R1-CMP-002-E/AC-04": {
@@ -1664,7 +1664,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-002-E --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-002-e.mjs"
+        "suite": "tools/verification/suites/r1-cmp-002-e.ts"
       }
     },
     "R1-CMP-003-A/AC-01": {
@@ -1703,7 +1703,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-003-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-003-a.mjs"
+        "suite": "tools/verification/suites/r1-cmp-003-a.ts"
       }
     },
     "R1-CMP-003-A/AC-02": {
@@ -1742,7 +1742,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-003-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-003-a.mjs"
+        "suite": "tools/verification/suites/r1-cmp-003-a.ts"
       }
     },
     "R1-CMP-003-A/AC-03": {
@@ -1781,7 +1781,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-003-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-003-a.mjs"
+        "suite": "tools/verification/suites/r1-cmp-003-a.ts"
       }
     },
     "R1-CMP-003-A/AC-04": {
@@ -1820,7 +1820,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-003-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-003-a.mjs"
+        "suite": "tools/verification/suites/r1-cmp-003-a.ts"
       }
     },
     "R1-CMP-003-B/AC-01": {
@@ -1854,7 +1854,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-003-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-003-b.mjs"
+        "suite": "tools/verification/suites/r1-cmp-003-b.ts"
       }
     },
     "R1-CMP-003-B/AC-02": {
@@ -1888,7 +1888,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-003-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-003-b.mjs"
+        "suite": "tools/verification/suites/r1-cmp-003-b.ts"
       }
     },
     "R1-CMP-003-B/AC-03": {
@@ -1922,7 +1922,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-003-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-003-b.mjs"
+        "suite": "tools/verification/suites/r1-cmp-003-b.ts"
       }
     },
     "R1-CMP-003-B/AC-04": {
@@ -1956,7 +1956,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-003-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-003-b.mjs"
+        "suite": "tools/verification/suites/r1-cmp-003-b.ts"
       }
     },
     "R1-CMP-003-C/AC-01": {
@@ -1995,7 +1995,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-003-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-003-c.mjs"
+        "suite": "tools/verification/suites/r1-cmp-003-c.ts"
       }
     },
     "R1-CMP-003-C/AC-02": {
@@ -2034,7 +2034,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-003-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-003-c.mjs"
+        "suite": "tools/verification/suites/r1-cmp-003-c.ts"
       }
     },
     "R1-CMP-003-C/AC-03": {
@@ -2073,7 +2073,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-003-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-003-c.mjs"
+        "suite": "tools/verification/suites/r1-cmp-003-c.ts"
       }
     },
     "R1-CMP-003-C/AC-04": {
@@ -2112,7 +2112,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-003-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-003-c.mjs"
+        "suite": "tools/verification/suites/r1-cmp-003-c.ts"
       }
     },
     "R1-CMP-004-A/AC-01": {
@@ -2144,7 +2144,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-004-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-004-a.mjs"
+        "suite": "tools/verification/suites/r1-cmp-004-a.ts"
       }
     },
     "R1-CMP-004-A/AC-02": {
@@ -2176,7 +2176,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-004-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-004-a.mjs"
+        "suite": "tools/verification/suites/r1-cmp-004-a.ts"
       }
     },
     "R1-CMP-004-A/AC-03": {
@@ -2208,7 +2208,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-004-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-004-a.mjs"
+        "suite": "tools/verification/suites/r1-cmp-004-a.ts"
       }
     },
     "R1-CMP-004-A/AC-04": {
@@ -2240,7 +2240,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-004-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-004-a.mjs"
+        "suite": "tools/verification/suites/r1-cmp-004-a.ts"
       }
     },
     "R1-CMP-004-B/AC-01": {
@@ -2269,7 +2269,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-004-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-004-b.mjs"
+        "suite": "tools/verification/suites/r1-cmp-004-b.ts"
       }
     },
     "R1-CMP-004-B/AC-02": {
@@ -2298,7 +2298,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-004-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-004-b.mjs"
+        "suite": "tools/verification/suites/r1-cmp-004-b.ts"
       }
     },
     "R1-CMP-004-B/AC-03": {
@@ -2327,7 +2327,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-004-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-004-b.mjs"
+        "suite": "tools/verification/suites/r1-cmp-004-b.ts"
       }
     },
     "R1-CMP-004-B/AC-04": {
@@ -2356,7 +2356,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-004-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-004-b.mjs"
+        "suite": "tools/verification/suites/r1-cmp-004-b.ts"
       }
     },
     "R1-CMP-005-A/AC-01": {
@@ -2390,7 +2390,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-005-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-005-a.mjs"
+        "suite": "tools/verification/suites/r1-cmp-005-a.ts"
       }
     },
     "R1-CMP-005-A/AC-02": {
@@ -2424,7 +2424,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-005-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-005-a.mjs"
+        "suite": "tools/verification/suites/r1-cmp-005-a.ts"
       }
     },
     "R1-CMP-005-A/AC-03": {
@@ -2458,7 +2458,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-005-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-005-a.mjs"
+        "suite": "tools/verification/suites/r1-cmp-005-a.ts"
       }
     },
     "R1-CMP-005-A/AC-04": {
@@ -2492,7 +2492,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-005-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-005-a.mjs"
+        "suite": "tools/verification/suites/r1-cmp-005-a.ts"
       }
     },
     "R1-CMP-005-B/AC-01": {
@@ -2525,7 +2525,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-005-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-005-b.mjs"
+        "suite": "tools/verification/suites/r1-cmp-005-b.ts"
       }
     },
     "R1-CMP-005-B/AC-02": {
@@ -2558,7 +2558,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-005-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-005-b.mjs"
+        "suite": "tools/verification/suites/r1-cmp-005-b.ts"
       }
     },
     "R1-CMP-005-B/AC-03": {
@@ -2591,7 +2591,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-005-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-005-b.mjs"
+        "suite": "tools/verification/suites/r1-cmp-005-b.ts"
       }
     },
     "R1-CMP-005-B/AC-04": {
@@ -2624,7 +2624,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-005-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-005-b.mjs"
+        "suite": "tools/verification/suites/r1-cmp-005-b.ts"
       }
     },
     "R1-CMP-006-A/AC-01": {
@@ -2673,7 +2673,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-006-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-006-a.mjs"
+        "suite": "tools/verification/suites/r1-cmp-006-a.ts"
       }
     },
     "R1-CMP-006-A/AC-02": {
@@ -2722,7 +2722,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-006-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-006-a.mjs"
+        "suite": "tools/verification/suites/r1-cmp-006-a.ts"
       }
     },
     "R1-CMP-006-A/AC-03": {
@@ -2771,7 +2771,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-006-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-006-a.mjs"
+        "suite": "tools/verification/suites/r1-cmp-006-a.ts"
       }
     },
     "R1-CMP-006-A/AC-04": {
@@ -2820,7 +2820,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-006-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-006-a.mjs"
+        "suite": "tools/verification/suites/r1-cmp-006-a.ts"
       }
     },
     "R1-CMP-006-B/AC-01": {
@@ -2850,7 +2850,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-006-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-006-b.mjs"
+        "suite": "tools/verification/suites/r1-cmp-006-b.ts"
       }
     },
     "R1-CMP-006-B/AC-02": {
@@ -2880,7 +2880,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-006-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-006-b.mjs"
+        "suite": "tools/verification/suites/r1-cmp-006-b.ts"
       }
     },
     "R1-CMP-006-B/AC-03": {
@@ -2910,7 +2910,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-006-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-006-b.mjs"
+        "suite": "tools/verification/suites/r1-cmp-006-b.ts"
       }
     },
     "R1-CMP-006-B/AC-04": {
@@ -2940,7 +2940,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-006-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-006-b.mjs"
+        "suite": "tools/verification/suites/r1-cmp-006-b.ts"
       }
     },
     "R1-CMP-006-C/AC-01": {
@@ -2976,7 +2976,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-006-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-006-c.mjs"
+        "suite": "tools/verification/suites/r1-cmp-006-c.ts"
       }
     },
     "R1-CMP-006-C/AC-02": {
@@ -3012,7 +3012,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-006-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-006-c.mjs"
+        "suite": "tools/verification/suites/r1-cmp-006-c.ts"
       }
     },
     "R1-CMP-006-C/AC-03": {
@@ -3048,7 +3048,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-006-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-006-c.mjs"
+        "suite": "tools/verification/suites/r1-cmp-006-c.ts"
       }
     },
     "R1-CMP-006-C/AC-04": {
@@ -3084,7 +3084,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-006-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-006-c.mjs"
+        "suite": "tools/verification/suites/r1-cmp-006-c.ts"
       }
     },
     "R1-CMP-006-D/AC-01": {
@@ -3124,7 +3124,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-006-D --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-006-d.mjs"
+        "suite": "tools/verification/suites/r1-cmp-006-d.ts"
       }
     },
     "R1-CMP-006-D/AC-02": {
@@ -3164,7 +3164,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-006-D --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-006-d.mjs"
+        "suite": "tools/verification/suites/r1-cmp-006-d.ts"
       }
     },
     "R1-CMP-006-D/AC-03": {
@@ -3204,7 +3204,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-006-D --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-006-d.mjs"
+        "suite": "tools/verification/suites/r1-cmp-006-d.ts"
       }
     },
     "R1-CMP-006-D/AC-04": {
@@ -3244,7 +3244,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-006-D --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-006-d.mjs"
+        "suite": "tools/verification/suites/r1-cmp-006-d.ts"
       }
     },
     "R1-CMP-007-A/AC-01": {
@@ -3280,7 +3280,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-007-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-007-a.mjs"
+        "suite": "tools/verification/suites/r1-cmp-007-a.ts"
       }
     },
     "R1-CMP-007-A/AC-02": {
@@ -3316,7 +3316,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-007-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-007-a.mjs"
+        "suite": "tools/verification/suites/r1-cmp-007-a.ts"
       }
     },
     "R1-CMP-007-A/AC-03": {
@@ -3352,7 +3352,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-007-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-007-a.mjs"
+        "suite": "tools/verification/suites/r1-cmp-007-a.ts"
       }
     },
     "R1-CMP-007-A/AC-04": {
@@ -3388,7 +3388,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-007-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-007-a.mjs"
+        "suite": "tools/verification/suites/r1-cmp-007-a.ts"
       }
     },
     "R1-CMP-007-B/AC-01": {
@@ -3433,7 +3433,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-007-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-007-b.mjs"
+        "suite": "tools/verification/suites/r1-cmp-007-b.ts"
       }
     },
     "R1-CMP-007-B/AC-02": {
@@ -3478,7 +3478,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-007-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-007-b.mjs"
+        "suite": "tools/verification/suites/r1-cmp-007-b.ts"
       }
     },
     "R1-CMP-007-B/AC-03": {
@@ -3523,7 +3523,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-007-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-007-b.mjs"
+        "suite": "tools/verification/suites/r1-cmp-007-b.ts"
       }
     },
     "R1-CMP-007-B/AC-04": {
@@ -3568,7 +3568,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-007-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-007-b.mjs"
+        "suite": "tools/verification/suites/r1-cmp-007-b.ts"
       }
     },
     "R1-CMP-008-A/AC-01": {
@@ -3603,7 +3603,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-008-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-008-a.mjs"
+        "suite": "tools/verification/suites/r1-cmp-008-a.ts"
       }
     },
     "R1-CMP-008-A/AC-02": {
@@ -3638,7 +3638,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-008-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-008-a.mjs"
+        "suite": "tools/verification/suites/r1-cmp-008-a.ts"
       }
     },
     "R1-CMP-008-A/AC-03": {
@@ -3673,7 +3673,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-008-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-008-a.mjs"
+        "suite": "tools/verification/suites/r1-cmp-008-a.ts"
       }
     },
     "R1-CMP-008-A/AC-04": {
@@ -3708,7 +3708,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-008-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-008-a.mjs"
+        "suite": "tools/verification/suites/r1-cmp-008-a.ts"
       }
     },
     "R1-CMP-008-B/AC-01": {
@@ -3738,7 +3738,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-008-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-008-b.mjs"
+        "suite": "tools/verification/suites/r1-cmp-008-b.ts"
       }
     },
     "R1-CMP-008-B/AC-02": {
@@ -3768,7 +3768,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-008-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-008-b.mjs"
+        "suite": "tools/verification/suites/r1-cmp-008-b.ts"
       }
     },
     "R1-CMP-008-B/AC-03": {
@@ -3798,7 +3798,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-008-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-008-b.mjs"
+        "suite": "tools/verification/suites/r1-cmp-008-b.ts"
       }
     },
     "R1-CMP-008-B/AC-04": {
@@ -3828,7 +3828,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-008-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-008-b.mjs"
+        "suite": "tools/verification/suites/r1-cmp-008-b.ts"
       }
     },
     "R1-CMP-008-C/AC-01": {
@@ -3858,7 +3858,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-008-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-008-c.mjs"
+        "suite": "tools/verification/suites/r1-cmp-008-c.ts"
       }
     },
     "R1-CMP-008-C/AC-02": {
@@ -3888,7 +3888,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-008-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-008-c.mjs"
+        "suite": "tools/verification/suites/r1-cmp-008-c.ts"
       }
     },
     "R1-CMP-008-C/AC-03": {
@@ -3918,7 +3918,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-008-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-008-c.mjs"
+        "suite": "tools/verification/suites/r1-cmp-008-c.ts"
       }
     },
     "R1-CMP-008-C/AC-04": {
@@ -3948,7 +3948,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-008-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-008-c.mjs"
+        "suite": "tools/verification/suites/r1-cmp-008-c.ts"
       }
     },
     "R1-CMP-008-D/AC-01": {
@@ -3982,7 +3982,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-008-D --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-008-d.mjs"
+        "suite": "tools/verification/suites/r1-cmp-008-d.ts"
       }
     },
     "R1-CMP-008-D/AC-02": {
@@ -4016,7 +4016,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-008-D --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-008-d.mjs"
+        "suite": "tools/verification/suites/r1-cmp-008-d.ts"
       }
     },
     "R1-CMP-008-D/AC-03": {
@@ -4050,7 +4050,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-008-D --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-008-d.mjs"
+        "suite": "tools/verification/suites/r1-cmp-008-d.ts"
       }
     },
     "R1-CMP-008-D/AC-04": {
@@ -4084,7 +4084,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-008-D --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-008-d.mjs"
+        "suite": "tools/verification/suites/r1-cmp-008-d.ts"
       }
     },
     "R1-CMP-009-A/AC-01": {
@@ -4120,7 +4120,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-009-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-009-a.mjs"
+        "suite": "tools/verification/suites/r1-cmp-009-a.ts"
       }
     },
     "R1-CMP-009-A/AC-02": {
@@ -4156,7 +4156,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-009-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-009-a.mjs"
+        "suite": "tools/verification/suites/r1-cmp-009-a.ts"
       }
     },
     "R1-CMP-009-A/AC-03": {
@@ -4192,7 +4192,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-009-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-009-a.mjs"
+        "suite": "tools/verification/suites/r1-cmp-009-a.ts"
       }
     },
     "R1-CMP-009-A/AC-04": {
@@ -4228,7 +4228,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-009-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-009-a.mjs"
+        "suite": "tools/verification/suites/r1-cmp-009-a.ts"
       }
     },
     "R1-CMP-009-B/AC-01": {
@@ -4266,7 +4266,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-009-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-009-b.mjs"
+        "suite": "tools/verification/suites/r1-cmp-009-b.ts"
       }
     },
     "R1-CMP-009-B/AC-02": {
@@ -4304,7 +4304,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-009-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-009-b.mjs"
+        "suite": "tools/verification/suites/r1-cmp-009-b.ts"
       }
     },
     "R1-CMP-009-B/AC-03": {
@@ -4342,7 +4342,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-009-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-009-b.mjs"
+        "suite": "tools/verification/suites/r1-cmp-009-b.ts"
       }
     },
     "R1-CMP-009-B/AC-04": {
@@ -4380,7 +4380,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-009-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-009-b.mjs"
+        "suite": "tools/verification/suites/r1-cmp-009-b.ts"
       }
     },
     "R1-CMP-009-C/AC-01": {
@@ -4424,7 +4424,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-009-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-009-c.mjs"
+        "suite": "tools/verification/suites/r1-cmp-009-c.ts"
       }
     },
     "R1-CMP-009-C/AC-02": {
@@ -4468,7 +4468,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-009-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-009-c.mjs"
+        "suite": "tools/verification/suites/r1-cmp-009-c.ts"
       }
     },
     "R1-CMP-009-C/AC-03": {
@@ -4512,7 +4512,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-009-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-009-c.mjs"
+        "suite": "tools/verification/suites/r1-cmp-009-c.ts"
       }
     },
     "R1-CMP-009-C/AC-04": {
@@ -4556,7 +4556,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-009-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-009-c.mjs"
+        "suite": "tools/verification/suites/r1-cmp-009-c.ts"
       }
     },
     "R1-CMP-009-D/AC-01": {
@@ -4594,7 +4594,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-009-D --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-009-d.mjs"
+        "suite": "tools/verification/suites/r1-cmp-009-d.ts"
       }
     },
     "R1-CMP-009-D/AC-02": {
@@ -4632,7 +4632,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-009-D --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-009-d.mjs"
+        "suite": "tools/verification/suites/r1-cmp-009-d.ts"
       }
     },
     "R1-CMP-009-D/AC-03": {
@@ -4670,7 +4670,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-009-D --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-009-d.mjs"
+        "suite": "tools/verification/suites/r1-cmp-009-d.ts"
       }
     },
     "R1-CMP-009-D/AC-04": {
@@ -4708,7 +4708,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-009-D --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-009-d.mjs"
+        "suite": "tools/verification/suites/r1-cmp-009-d.ts"
       }
     },
     "R1-CMP-010-A/AC-01": {
@@ -4745,7 +4745,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-010-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-010-a.mjs"
+        "suite": "tools/verification/suites/r1-cmp-010-a.ts"
       }
     },
     "R1-CMP-010-A/AC-02": {
@@ -4782,7 +4782,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-010-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-010-a.mjs"
+        "suite": "tools/verification/suites/r1-cmp-010-a.ts"
       }
     },
     "R1-CMP-010-A/AC-03": {
@@ -4819,7 +4819,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-010-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-010-a.mjs"
+        "suite": "tools/verification/suites/r1-cmp-010-a.ts"
       }
     },
     "R1-CMP-010-A/AC-04": {
@@ -4856,7 +4856,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-010-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-010-a.mjs"
+        "suite": "tools/verification/suites/r1-cmp-010-a.ts"
       }
     },
     "R1-CMP-010-B/AC-01": {
@@ -4912,7 +4912,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-010-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-010-b.mjs"
+        "suite": "tools/verification/suites/r1-cmp-010-b.ts"
       }
     },
     "R1-CMP-010-B/AC-02": {
@@ -4968,7 +4968,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-010-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-010-b.mjs"
+        "suite": "tools/verification/suites/r1-cmp-010-b.ts"
       }
     },
     "R1-CMP-010-B/AC-03": {
@@ -5024,7 +5024,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-010-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-010-b.mjs"
+        "suite": "tools/verification/suites/r1-cmp-010-b.ts"
       }
     },
     "R1-CMP-010-B/AC-04": {
@@ -5080,7 +5080,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-010-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-010-b.mjs"
+        "suite": "tools/verification/suites/r1-cmp-010-b.ts"
       }
     },
     "R1-CMP-010-C/AC-01": {
@@ -5114,7 +5114,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-010-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-010-c.mjs"
+        "suite": "tools/verification/suites/r1-cmp-010-c.ts"
       }
     },
     "R1-CMP-010-C/AC-02": {
@@ -5148,7 +5148,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-010-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-010-c.mjs"
+        "suite": "tools/verification/suites/r1-cmp-010-c.ts"
       }
     },
     "R1-CMP-010-C/AC-03": {
@@ -5182,7 +5182,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-010-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-010-c.mjs"
+        "suite": "tools/verification/suites/r1-cmp-010-c.ts"
       }
     },
     "R1-CMP-010-C/AC-04": {
@@ -5216,7 +5216,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-010-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-010-c.mjs"
+        "suite": "tools/verification/suites/r1-cmp-010-c.ts"
       }
     },
     "R1-CMP-010-D/AC-01": {
@@ -5244,7 +5244,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-010-D --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-010-d.mjs"
+        "suite": "tools/verification/suites/r1-cmp-010-d.ts"
       }
     },
     "R1-CMP-010-D/AC-02": {
@@ -5272,7 +5272,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-010-D --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-010-d.mjs"
+        "suite": "tools/verification/suites/r1-cmp-010-d.ts"
       }
     },
     "R1-CMP-010-D/AC-03": {
@@ -5300,7 +5300,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-010-D --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-010-d.mjs"
+        "suite": "tools/verification/suites/r1-cmp-010-d.ts"
       }
     },
     "R1-CMP-010-D/AC-04": {
@@ -5328,7 +5328,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-010-D --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-010-d.mjs"
+        "suite": "tools/verification/suites/r1-cmp-010-d.ts"
       }
     },
     "R1-CMP-011-A/AC-01": {
@@ -5360,7 +5360,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-011-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-011-a.mjs"
+        "suite": "tools/verification/suites/r1-cmp-011-a.ts"
       }
     },
     "R1-CMP-011-A/AC-02": {
@@ -5392,7 +5392,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-011-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-011-a.mjs"
+        "suite": "tools/verification/suites/r1-cmp-011-a.ts"
       }
     },
     "R1-CMP-011-A/AC-03": {
@@ -5424,7 +5424,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-011-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-011-a.mjs"
+        "suite": "tools/verification/suites/r1-cmp-011-a.ts"
       }
     },
     "R1-CMP-011-A/AC-04": {
@@ -5456,7 +5456,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-011-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-011-a.mjs"
+        "suite": "tools/verification/suites/r1-cmp-011-a.ts"
       }
     },
     "R1-CMP-011-B/AC-01": {
@@ -5495,7 +5495,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-011-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-011-b.mjs"
+        "suite": "tools/verification/suites/r1-cmp-011-b.ts"
       }
     },
     "R1-CMP-011-B/AC-02": {
@@ -5534,7 +5534,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-011-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-011-b.mjs"
+        "suite": "tools/verification/suites/r1-cmp-011-b.ts"
       }
     },
     "R1-CMP-011-B/AC-03": {
@@ -5573,7 +5573,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-011-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-011-b.mjs"
+        "suite": "tools/verification/suites/r1-cmp-011-b.ts"
       }
     },
     "R1-CMP-011-B/AC-04": {
@@ -5612,7 +5612,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-011-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-011-b.mjs"
+        "suite": "tools/verification/suites/r1-cmp-011-b.ts"
       }
     },
     "R1-CMP-011-C/AC-01": {
@@ -5651,7 +5651,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-011-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-011-c.mjs"
+        "suite": "tools/verification/suites/r1-cmp-011-c.ts"
       }
     },
     "R1-CMP-011-C/AC-02": {
@@ -5690,7 +5690,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-011-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-011-c.mjs"
+        "suite": "tools/verification/suites/r1-cmp-011-c.ts"
       }
     },
     "R1-CMP-011-C/AC-03": {
@@ -5729,7 +5729,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-011-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-011-c.mjs"
+        "suite": "tools/verification/suites/r1-cmp-011-c.ts"
       }
     },
     "R1-CMP-011-C/AC-04": {
@@ -5768,7 +5768,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-011-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-011-c.mjs"
+        "suite": "tools/verification/suites/r1-cmp-011-c.ts"
       }
     },
     "R1-CMP-011-D/AC-01": {
@@ -5795,7 +5795,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-011-D --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-011-d.mjs"
+        "suite": "tools/verification/suites/r1-cmp-011-d.ts"
       }
     },
     "R1-CMP-011-D/AC-02": {
@@ -5822,7 +5822,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-011-D --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-011-d.mjs"
+        "suite": "tools/verification/suites/r1-cmp-011-d.ts"
       }
     },
     "R1-CMP-011-D/AC-03": {
@@ -5849,7 +5849,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-011-D --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-011-d.mjs"
+        "suite": "tools/verification/suites/r1-cmp-011-d.ts"
       }
     },
     "R1-CMP-011-D/AC-04": {
@@ -5876,7 +5876,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-011-D --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-011-d.mjs"
+        "suite": "tools/verification/suites/r1-cmp-011-d.ts"
       }
     },
     "R1-CMP-012-A/AC-01": {
@@ -5930,7 +5930,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-012-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-012-a.mjs"
+        "suite": "tools/verification/suites/r1-cmp-012-a.ts"
       }
     },
     "R1-CMP-012-A/AC-02": {
@@ -5984,7 +5984,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-012-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-012-a.mjs"
+        "suite": "tools/verification/suites/r1-cmp-012-a.ts"
       }
     },
     "R1-CMP-012-A/AC-03": {
@@ -6038,7 +6038,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-012-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-012-a.mjs"
+        "suite": "tools/verification/suites/r1-cmp-012-a.ts"
       }
     },
     "R1-CMP-012-A/AC-04": {
@@ -6092,7 +6092,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-012-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-012-a.mjs"
+        "suite": "tools/verification/suites/r1-cmp-012-a.ts"
       }
     },
     "R1-CMP-012-B/AC-01": {
@@ -6137,7 +6137,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-012-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-012-b.mjs"
+        "suite": "tools/verification/suites/r1-cmp-012-b.ts"
       }
     },
     "R1-CMP-012-B/AC-02": {
@@ -6182,7 +6182,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-012-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-012-b.mjs"
+        "suite": "tools/verification/suites/r1-cmp-012-b.ts"
       }
     },
     "R1-CMP-012-B/AC-03": {
@@ -6227,7 +6227,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-012-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-012-b.mjs"
+        "suite": "tools/verification/suites/r1-cmp-012-b.ts"
       }
     },
     "R1-CMP-012-B/AC-04": {
@@ -6272,7 +6272,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-012-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-012-b.mjs"
+        "suite": "tools/verification/suites/r1-cmp-012-b.ts"
       }
     },
     "R1-CMP-012-C/AC-01": {
@@ -6307,7 +6307,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-012-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-012-c.mjs"
+        "suite": "tools/verification/suites/r1-cmp-012-c.ts"
       }
     },
     "R1-CMP-012-C/AC-02": {
@@ -6342,7 +6342,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-012-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-012-c.mjs"
+        "suite": "tools/verification/suites/r1-cmp-012-c.ts"
       }
     },
     "R1-CMP-012-C/AC-03": {
@@ -6377,7 +6377,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-012-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-012-c.mjs"
+        "suite": "tools/verification/suites/r1-cmp-012-c.ts"
       }
     },
     "R1-CMP-012-C/AC-04": {
@@ -6412,7 +6412,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-012-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-012-c.mjs"
+        "suite": "tools/verification/suites/r1-cmp-012-c.ts"
       }
     },
     "R1-CMP-013-A/AC-01": {
@@ -6465,7 +6465,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-013-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-013-a.mjs"
+        "suite": "tools/verification/suites/r1-cmp-013-a.ts"
       }
     },
     "R1-CMP-013-A/AC-02": {
@@ -6518,7 +6518,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-013-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-013-a.mjs"
+        "suite": "tools/verification/suites/r1-cmp-013-a.ts"
       }
     },
     "R1-CMP-013-A/AC-03": {
@@ -6571,7 +6571,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-013-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-013-a.mjs"
+        "suite": "tools/verification/suites/r1-cmp-013-a.ts"
       }
     },
     "R1-CMP-013-A/AC-04": {
@@ -6624,7 +6624,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-013-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-013-a.mjs"
+        "suite": "tools/verification/suites/r1-cmp-013-a.ts"
       }
     },
     "R1-CMP-013-B/AC-01": {
@@ -6666,7 +6666,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-013-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-013-b.mjs"
+        "suite": "tools/verification/suites/r1-cmp-013-b.ts"
       }
     },
     "R1-CMP-013-B/AC-02": {
@@ -6708,7 +6708,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-013-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-013-b.mjs"
+        "suite": "tools/verification/suites/r1-cmp-013-b.ts"
       }
     },
     "R1-CMP-013-B/AC-03": {
@@ -6750,7 +6750,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-013-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-013-b.mjs"
+        "suite": "tools/verification/suites/r1-cmp-013-b.ts"
       }
     },
     "R1-CMP-013-B/AC-04": {
@@ -6792,7 +6792,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-013-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-013-b.mjs"
+        "suite": "tools/verification/suites/r1-cmp-013-b.ts"
       }
     },
     "R1-CMP-013-C/AC-01": {
@@ -6844,7 +6844,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-013-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-013-c.mjs"
+        "suite": "tools/verification/suites/r1-cmp-013-c.ts"
       }
     },
     "R1-CMP-013-C/AC-02": {
@@ -6896,7 +6896,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-013-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-013-c.mjs"
+        "suite": "tools/verification/suites/r1-cmp-013-c.ts"
       }
     },
     "R1-CMP-013-C/AC-03": {
@@ -6948,7 +6948,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-013-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-013-c.mjs"
+        "suite": "tools/verification/suites/r1-cmp-013-c.ts"
       }
     },
     "R1-CMP-013-C/AC-04": {
@@ -7000,7 +7000,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-013-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-013-c.mjs"
+        "suite": "tools/verification/suites/r1-cmp-013-c.ts"
       }
     },
     "R1-CMP-014-A/AC-01": {
@@ -7032,7 +7032,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-014-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-014-a.mjs"
+        "suite": "tools/verification/suites/r1-cmp-014-a.ts"
       }
     },
     "R1-CMP-014-A/AC-02": {
@@ -7064,7 +7064,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-014-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-014-a.mjs"
+        "suite": "tools/verification/suites/r1-cmp-014-a.ts"
       }
     },
     "R1-CMP-014-A/AC-03": {
@@ -7096,7 +7096,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-014-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-014-a.mjs"
+        "suite": "tools/verification/suites/r1-cmp-014-a.ts"
       }
     },
     "R1-CMP-014-A/AC-04": {
@@ -7128,7 +7128,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-014-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-014-a.mjs"
+        "suite": "tools/verification/suites/r1-cmp-014-a.ts"
       }
     },
     "R1-CMP-014-B/AC-01": {
@@ -7158,7 +7158,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-014-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-014-b.mjs"
+        "suite": "tools/verification/suites/r1-cmp-014-b.ts"
       }
     },
     "R1-CMP-014-B/AC-02": {
@@ -7188,7 +7188,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-014-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-014-b.mjs"
+        "suite": "tools/verification/suites/r1-cmp-014-b.ts"
       }
     },
     "R1-CMP-014-B/AC-03": {
@@ -7218,7 +7218,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-014-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-014-b.mjs"
+        "suite": "tools/verification/suites/r1-cmp-014-b.ts"
       }
     },
     "R1-CMP-014-B/AC-04": {
@@ -7248,7 +7248,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-014-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-014-b.mjs"
+        "suite": "tools/verification/suites/r1-cmp-014-b.ts"
       }
     },
     "R1-CMP-014-C/AC-01": {
@@ -7275,7 +7275,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-014-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-014-c.mjs"
+        "suite": "tools/verification/suites/r1-cmp-014-c.ts"
       }
     },
     "R1-CMP-014-C/AC-02": {
@@ -7302,7 +7302,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-014-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-014-c.mjs"
+        "suite": "tools/verification/suites/r1-cmp-014-c.ts"
       }
     },
     "R1-CMP-014-C/AC-03": {
@@ -7329,7 +7329,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-014-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-014-c.mjs"
+        "suite": "tools/verification/suites/r1-cmp-014-c.ts"
       }
     },
     "R1-CMP-014-C/AC-04": {
@@ -7356,7 +7356,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-014-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-014-c.mjs"
+        "suite": "tools/verification/suites/r1-cmp-014-c.ts"
       }
     },
     "R1-CMP-015-A/AC-01": {
@@ -7404,7 +7404,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-015-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-015-a.mjs"
+        "suite": "tools/verification/suites/r1-cmp-015-a.ts"
       }
     },
     "R1-CMP-015-A/AC-02": {
@@ -7452,7 +7452,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-015-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-015-a.mjs"
+        "suite": "tools/verification/suites/r1-cmp-015-a.ts"
       }
     },
     "R1-CMP-015-A/AC-03": {
@@ -7500,7 +7500,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-015-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-015-a.mjs"
+        "suite": "tools/verification/suites/r1-cmp-015-a.ts"
       }
     },
     "R1-CMP-015-A/AC-04": {
@@ -7548,7 +7548,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-015-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-015-a.mjs"
+        "suite": "tools/verification/suites/r1-cmp-015-a.ts"
       }
     },
     "R1-CMP-015-B/AC-01": {
@@ -7585,7 +7585,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-015-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-015-b.mjs"
+        "suite": "tools/verification/suites/r1-cmp-015-b.ts"
       }
     },
     "R1-CMP-015-B/AC-02": {
@@ -7622,7 +7622,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-015-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-015-b.mjs"
+        "suite": "tools/verification/suites/r1-cmp-015-b.ts"
       }
     },
     "R1-CMP-015-B/AC-03": {
@@ -7659,7 +7659,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-015-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-015-b.mjs"
+        "suite": "tools/verification/suites/r1-cmp-015-b.ts"
       }
     },
     "R1-CMP-015-B/AC-04": {
@@ -7696,7 +7696,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-015-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-015-b.mjs"
+        "suite": "tools/verification/suites/r1-cmp-015-b.ts"
       }
     },
     "R1-CMP-015-C/AC-01": {
@@ -7726,7 +7726,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-015-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-015-c.mjs"
+        "suite": "tools/verification/suites/r1-cmp-015-c.ts"
       }
     },
     "R1-CMP-015-C/AC-02": {
@@ -7756,7 +7756,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-015-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-015-c.mjs"
+        "suite": "tools/verification/suites/r1-cmp-015-c.ts"
       }
     },
     "R1-CMP-015-C/AC-03": {
@@ -7786,7 +7786,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-015-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-015-c.mjs"
+        "suite": "tools/verification/suites/r1-cmp-015-c.ts"
       }
     },
     "R1-CMP-015-C/AC-04": {
@@ -7816,7 +7816,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-015-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-015-c.mjs"
+        "suite": "tools/verification/suites/r1-cmp-015-c.ts"
       }
     },
     "R1-CMP-016-A/AC-01": {
@@ -7879,7 +7879,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-016-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-016-a.mjs"
+        "suite": "tools/verification/suites/r1-cmp-016-a.ts"
       }
     },
     "R1-CMP-016-A/AC-02": {
@@ -7942,7 +7942,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-016-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-016-a.mjs"
+        "suite": "tools/verification/suites/r1-cmp-016-a.ts"
       }
     },
     "R1-CMP-016-A/AC-03": {
@@ -8005,7 +8005,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-016-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-016-a.mjs"
+        "suite": "tools/verification/suites/r1-cmp-016-a.ts"
       }
     },
     "R1-CMP-016-A/AC-04": {
@@ -8068,7 +8068,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-016-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-016-a.mjs"
+        "suite": "tools/verification/suites/r1-cmp-016-a.ts"
       }
     },
     "R1-CMP-016-B/AC-01": {
@@ -8099,7 +8099,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-016-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-016-b.mjs"
+        "suite": "tools/verification/suites/r1-cmp-016-b.ts"
       }
     },
     "R1-CMP-016-B/AC-02": {
@@ -8130,7 +8130,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-016-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-016-b.mjs"
+        "suite": "tools/verification/suites/r1-cmp-016-b.ts"
       }
     },
     "R1-CMP-016-B/AC-03": {
@@ -8161,7 +8161,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-016-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-016-b.mjs"
+        "suite": "tools/verification/suites/r1-cmp-016-b.ts"
       }
     },
     "R1-CMP-016-B/AC-04": {
@@ -8192,7 +8192,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-CMP-016-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-cmp-016-b.mjs"
+        "suite": "tools/verification/suites/r1-cmp-016-b.ts"
       }
     },
     "R1-COM-001-A/AC-01": {
@@ -8223,7 +8223,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-COM-001-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-com-001-a.mjs"
+        "suite": "tools/verification/suites/r1-com-001-a.ts"
       }
     },
     "R1-COM-001-A/AC-02": {
@@ -8254,7 +8254,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-COM-001-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-com-001-a.mjs"
+        "suite": "tools/verification/suites/r1-com-001-a.ts"
       }
     },
     "R1-COM-001-A/AC-03": {
@@ -8285,7 +8285,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-COM-001-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-com-001-a.mjs"
+        "suite": "tools/verification/suites/r1-com-001-a.ts"
       }
     },
     "R1-COM-001-A/AC-04": {
@@ -8316,7 +8316,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-COM-001-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-com-001-a.mjs"
+        "suite": "tools/verification/suites/r1-com-001-a.ts"
       }
     },
     "R1-COM-001-B/AC-01": {
@@ -8345,7 +8345,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-COM-001-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-com-001-b.mjs"
+        "suite": "tools/verification/suites/r1-com-001-b.ts"
       }
     },
     "R1-COM-001-B/AC-02": {
@@ -8374,7 +8374,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-COM-001-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-com-001-b.mjs"
+        "suite": "tools/verification/suites/r1-com-001-b.ts"
       }
     },
     "R1-COM-001-B/AC-03": {
@@ -8403,7 +8403,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-COM-001-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-com-001-b.mjs"
+        "suite": "tools/verification/suites/r1-com-001-b.ts"
       }
     },
     "R1-COM-001-B/AC-04": {
@@ -8432,7 +8432,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-COM-001-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-com-001-b.mjs"
+        "suite": "tools/verification/suites/r1-com-001-b.ts"
       }
     },
     "R1-FND-001-A/AC-01": {
@@ -8558,7 +8558,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-FND-001-A --contract docs/implementation/queue-contract.json",
         "status": "registered",
-        "suite": "tools/verification/suites/r1-fnd-001-a.mjs"
+        "suite": "tools/verification/suites/r1-fnd-001-a.ts"
       }
     },
     "R1-FND-001-A/AC-02": {
@@ -8684,7 +8684,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-FND-001-A --contract docs/implementation/queue-contract.json",
         "status": "registered",
-        "suite": "tools/verification/suites/r1-fnd-001-a.mjs"
+        "suite": "tools/verification/suites/r1-fnd-001-a.ts"
       }
     },
     "R1-FND-001-A/AC-03": {
@@ -8810,7 +8810,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-FND-001-A --contract docs/implementation/queue-contract.json",
         "status": "registered",
-        "suite": "tools/verification/suites/r1-fnd-001-a.mjs"
+        "suite": "tools/verification/suites/r1-fnd-001-a.ts"
       }
     },
     "R1-FND-001-A/AC-04": {
@@ -8936,7 +8936,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-FND-001-A --contract docs/implementation/queue-contract.json",
         "status": "registered",
-        "suite": "tools/verification/suites/r1-fnd-001-a.mjs"
+        "suite": "tools/verification/suites/r1-fnd-001-a.ts"
       }
     },
     "R1-FND-001-B/AC-01": {
@@ -8981,7 +8981,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-FND-001-B --contract docs/implementation/queue-contract.json",
         "status": "registered",
-        "suite": "tools/verification/suites/r1-fnd-001-b.mjs"
+        "suite": "tools/verification/suites/r1-fnd-001-b.ts"
       }
     },
     "R1-FND-001-B/AC-02": {
@@ -9026,7 +9026,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-FND-001-B --contract docs/implementation/queue-contract.json",
         "status": "registered",
-        "suite": "tools/verification/suites/r1-fnd-001-b.mjs"
+        "suite": "tools/verification/suites/r1-fnd-001-b.ts"
       }
     },
     "R1-FND-001-B/AC-03": {
@@ -9071,7 +9071,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-FND-001-B --contract docs/implementation/queue-contract.json",
         "status": "registered",
-        "suite": "tools/verification/suites/r1-fnd-001-b.mjs"
+        "suite": "tools/verification/suites/r1-fnd-001-b.ts"
       }
     },
     "R1-FND-001-B/AC-04": {
@@ -9116,7 +9116,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-FND-001-B --contract docs/implementation/queue-contract.json",
         "status": "registered",
-        "suite": "tools/verification/suites/r1-fnd-001-b.mjs"
+        "suite": "tools/verification/suites/r1-fnd-001-b.ts"
       }
     },
     "R1-FND-002-A/AC-01": {
@@ -9151,7 +9151,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-FND-002-A --contract docs/implementation/queue-contract.json",
         "status": "registered",
-        "suite": "tools/verification/suites/r1-fnd-002-a.mjs"
+        "suite": "tools/verification/suites/r1-fnd-002-a.ts"
       }
     },
     "R1-FND-002-A/AC-02": {
@@ -9186,7 +9186,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-FND-002-A --contract docs/implementation/queue-contract.json",
         "status": "registered",
-        "suite": "tools/verification/suites/r1-fnd-002-a.mjs"
+        "suite": "tools/verification/suites/r1-fnd-002-a.ts"
       }
     },
     "R1-FND-002-A/AC-03": {
@@ -9221,7 +9221,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-FND-002-A --contract docs/implementation/queue-contract.json",
         "status": "registered",
-        "suite": "tools/verification/suites/r1-fnd-002-a.mjs"
+        "suite": "tools/verification/suites/r1-fnd-002-a.ts"
       }
     },
     "R1-FND-002-A/AC-04": {
@@ -9256,7 +9256,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-FND-002-A --contract docs/implementation/queue-contract.json",
         "status": "registered",
-        "suite": "tools/verification/suites/r1-fnd-002-a.mjs"
+        "suite": "tools/verification/suites/r1-fnd-002-a.ts"
       }
     },
     "R1-FND-002-B/AC-01": {
@@ -9287,7 +9287,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-FND-002-B --contract docs/implementation/queue-contract.json",
         "status": "registered",
-        "suite": "tools/verification/suites/r1-fnd-002-b.mjs"
+        "suite": "tools/verification/suites/r1-fnd-002-b.ts"
       }
     },
     "R1-FND-002-B/AC-02": {
@@ -9318,7 +9318,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-FND-002-B --contract docs/implementation/queue-contract.json",
         "status": "registered",
-        "suite": "tools/verification/suites/r1-fnd-002-b.mjs"
+        "suite": "tools/verification/suites/r1-fnd-002-b.ts"
       }
     },
     "R1-FND-002-B/AC-03": {
@@ -9349,7 +9349,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-FND-002-B --contract docs/implementation/queue-contract.json",
         "status": "registered",
-        "suite": "tools/verification/suites/r1-fnd-002-b.mjs"
+        "suite": "tools/verification/suites/r1-fnd-002-b.ts"
       }
     },
     "R1-FND-002-B/AC-04": {
@@ -9380,7 +9380,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-FND-002-B --contract docs/implementation/queue-contract.json",
         "status": "registered",
-        "suite": "tools/verification/suites/r1-fnd-002-b.mjs"
+        "suite": "tools/verification/suites/r1-fnd-002-b.ts"
       }
     },
     "R1-FND-003-A/AC-01": {
@@ -9459,7 +9459,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-FND-003-A --contract docs/implementation/queue-contract.json",
         "status": "registered",
-        "suite": "tools/verification/suites/r1-fnd-003-a.mjs"
+        "suite": "tools/verification/suites/r1-fnd-003-a.ts"
       }
     },
     "R1-FND-003-A/AC-02": {
@@ -9538,7 +9538,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-FND-003-A --contract docs/implementation/queue-contract.json",
         "status": "registered",
-        "suite": "tools/verification/suites/r1-fnd-003-a.mjs"
+        "suite": "tools/verification/suites/r1-fnd-003-a.ts"
       }
     },
     "R1-FND-003-A/AC-03": {
@@ -9617,7 +9617,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-FND-003-A --contract docs/implementation/queue-contract.json",
         "status": "registered",
-        "suite": "tools/verification/suites/r1-fnd-003-a.mjs"
+        "suite": "tools/verification/suites/r1-fnd-003-a.ts"
       }
     },
     "R1-FND-003-A/AC-04": {
@@ -9696,7 +9696,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-FND-003-A --contract docs/implementation/queue-contract.json",
         "status": "registered",
-        "suite": "tools/verification/suites/r1-fnd-003-a.mjs"
+        "suite": "tools/verification/suites/r1-fnd-003-a.ts"
       }
     },
     "R1-FND-003-B/AC-01": {
@@ -9723,7 +9723,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-FND-003-B --contract docs/implementation/queue-contract.json",
         "status": "registered",
-        "suite": "tools/verification/suites/r1-fnd-003-b.mjs"
+        "suite": "tools/verification/suites/r1-fnd-003-b.ts"
       }
     },
     "R1-FND-003-B/AC-02": {
@@ -9750,7 +9750,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-FND-003-B --contract docs/implementation/queue-contract.json",
         "status": "registered",
-        "suite": "tools/verification/suites/r1-fnd-003-b.mjs"
+        "suite": "tools/verification/suites/r1-fnd-003-b.ts"
       }
     },
     "R1-FND-003-B/AC-03": {
@@ -9777,7 +9777,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-FND-003-B --contract docs/implementation/queue-contract.json",
         "status": "registered",
-        "suite": "tools/verification/suites/r1-fnd-003-b.mjs"
+        "suite": "tools/verification/suites/r1-fnd-003-b.ts"
       }
     },
     "R1-FND-003-B/AC-04": {
@@ -9804,7 +9804,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-FND-003-B --contract docs/implementation/queue-contract.json",
         "status": "registered",
-        "suite": "tools/verification/suites/r1-fnd-003-b.mjs"
+        "suite": "tools/verification/suites/r1-fnd-003-b.ts"
       }
     },
     "R1-FND-004-A/AC-01": {
@@ -9831,7 +9831,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-FND-004-A --contract docs/implementation/queue-contract.json",
         "status": "registered",
-        "suite": "tools/verification/suites/r1-fnd-004-a.mjs"
+        "suite": "tools/verification/suites/r1-fnd-004-a.ts"
       }
     },
     "R1-FND-004-A/AC-02": {
@@ -9858,7 +9858,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-FND-004-A --contract docs/implementation/queue-contract.json",
         "status": "registered",
-        "suite": "tools/verification/suites/r1-fnd-004-a.mjs"
+        "suite": "tools/verification/suites/r1-fnd-004-a.ts"
       }
     },
     "R1-FND-004-A/AC-03": {
@@ -9885,7 +9885,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-FND-004-A --contract docs/implementation/queue-contract.json",
         "status": "registered",
-        "suite": "tools/verification/suites/r1-fnd-004-a.mjs"
+        "suite": "tools/verification/suites/r1-fnd-004-a.ts"
       }
     },
     "R1-FND-004-A/AC-04": {
@@ -9912,7 +9912,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-FND-004-A --contract docs/implementation/queue-contract.json",
         "status": "registered",
-        "suite": "tools/verification/suites/r1-fnd-004-a.mjs"
+        "suite": "tools/verification/suites/r1-fnd-004-a.ts"
       }
     },
     "R1-FND-004-B/AC-01": {
@@ -10000,7 +10000,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-FND-004-B --contract docs/implementation/queue-contract.json",
         "status": "registered",
-        "suite": "tools/verification/suites/r1-fnd-004-b.mjs"
+        "suite": "tools/verification/suites/r1-fnd-004-b.ts"
       }
     },
     "R1-FND-004-B/AC-02": {
@@ -10088,7 +10088,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-FND-004-B --contract docs/implementation/queue-contract.json",
         "status": "registered",
-        "suite": "tools/verification/suites/r1-fnd-004-b.mjs"
+        "suite": "tools/verification/suites/r1-fnd-004-b.ts"
       }
     },
     "R1-FND-004-B/AC-03": {
@@ -10176,7 +10176,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-FND-004-B --contract docs/implementation/queue-contract.json",
         "status": "registered",
-        "suite": "tools/verification/suites/r1-fnd-004-b.mjs"
+        "suite": "tools/verification/suites/r1-fnd-004-b.ts"
       }
     },
     "R1-FND-004-B/AC-04": {
@@ -10264,7 +10264,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-FND-004-B --contract docs/implementation/queue-contract.json",
         "status": "registered",
-        "suite": "tools/verification/suites/r1-fnd-004-b.mjs"
+        "suite": "tools/verification/suites/r1-fnd-004-b.ts"
       }
     },
     "R1-FND-005-A/AC-01": {
@@ -10315,7 +10315,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-FND-005-A --contract docs/implementation/queue-contract.json",
         "status": "registered",
-        "suite": "tools/verification/suites/r1-fnd-005-a.mjs"
+        "suite": "tools/verification/suites/r1-fnd-005-a.ts"
       }
     },
     "R1-FND-005-A/AC-02": {
@@ -10366,7 +10366,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-FND-005-A --contract docs/implementation/queue-contract.json",
         "status": "registered",
-        "suite": "tools/verification/suites/r1-fnd-005-a.mjs"
+        "suite": "tools/verification/suites/r1-fnd-005-a.ts"
       }
     },
     "R1-FND-005-A/AC-03": {
@@ -10417,7 +10417,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-FND-005-A --contract docs/implementation/queue-contract.json",
         "status": "registered",
-        "suite": "tools/verification/suites/r1-fnd-005-a.mjs"
+        "suite": "tools/verification/suites/r1-fnd-005-a.ts"
       }
     },
     "R1-FND-005-A/AC-04": {
@@ -10468,7 +10468,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-FND-005-A --contract docs/implementation/queue-contract.json",
         "status": "registered",
-        "suite": "tools/verification/suites/r1-fnd-005-a.mjs"
+        "suite": "tools/verification/suites/r1-fnd-005-a.ts"
       }
     },
     "R1-FND-005-B/AC-01": {
@@ -10493,7 +10493,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-FND-005-B --contract docs/implementation/queue-contract.json",
         "status": "registered",
-        "suite": "tools/verification/suites/r1-fnd-005-b.mjs"
+        "suite": "tools/verification/suites/r1-fnd-005-b.ts"
       }
     },
     "R1-FND-005-B/AC-02": {
@@ -10518,7 +10518,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-FND-005-B --contract docs/implementation/queue-contract.json",
         "status": "registered",
-        "suite": "tools/verification/suites/r1-fnd-005-b.mjs"
+        "suite": "tools/verification/suites/r1-fnd-005-b.ts"
       }
     },
     "R1-FND-005-B/AC-03": {
@@ -10543,7 +10543,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-FND-005-B --contract docs/implementation/queue-contract.json",
         "status": "registered",
-        "suite": "tools/verification/suites/r1-fnd-005-b.mjs"
+        "suite": "tools/verification/suites/r1-fnd-005-b.ts"
       }
     },
     "R1-FND-005-B/AC-04": {
@@ -10568,7 +10568,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-FND-005-B --contract docs/implementation/queue-contract.json",
         "status": "registered",
-        "suite": "tools/verification/suites/r1-fnd-005-b.mjs"
+        "suite": "tools/verification/suites/r1-fnd-005-b.ts"
       }
     },
     "R1-GOV-001-A/AC-01": {
@@ -10619,7 +10619,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-GOV-001-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-gov-001-a.mjs"
+        "suite": "tools/verification/suites/r1-gov-001-a.ts"
       }
     },
     "R1-GOV-001-A/AC-02": {
@@ -10670,7 +10670,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-GOV-001-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-gov-001-a.mjs"
+        "suite": "tools/verification/suites/r1-gov-001-a.ts"
       }
     },
     "R1-GOV-001-A/AC-03": {
@@ -10721,7 +10721,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-GOV-001-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-gov-001-a.mjs"
+        "suite": "tools/verification/suites/r1-gov-001-a.ts"
       }
     },
     "R1-GOV-001-A/AC-04": {
@@ -10772,7 +10772,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-GOV-001-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-gov-001-a.mjs"
+        "suite": "tools/verification/suites/r1-gov-001-a.ts"
       }
     },
     "R1-GOV-001-B/AC-01": {
@@ -10802,7 +10802,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-GOV-001-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-gov-001-b.mjs"
+        "suite": "tools/verification/suites/r1-gov-001-b.ts"
       }
     },
     "R1-GOV-001-B/AC-02": {
@@ -10832,7 +10832,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-GOV-001-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-gov-001-b.mjs"
+        "suite": "tools/verification/suites/r1-gov-001-b.ts"
       }
     },
     "R1-GOV-001-B/AC-03": {
@@ -10862,7 +10862,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-GOV-001-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-gov-001-b.mjs"
+        "suite": "tools/verification/suites/r1-gov-001-b.ts"
       }
     },
     "R1-GOV-001-B/AC-04": {
@@ -10892,7 +10892,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-GOV-001-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-gov-001-b.mjs"
+        "suite": "tools/verification/suites/r1-gov-001-b.ts"
       }
     },
     "R1-GOV-001-C/AC-01": {
@@ -10948,7 +10948,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-GOV-001-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-gov-001-c.mjs"
+        "suite": "tools/verification/suites/r1-gov-001-c.ts"
       }
     },
     "R1-GOV-001-C/AC-02": {
@@ -11004,7 +11004,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-GOV-001-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-gov-001-c.mjs"
+        "suite": "tools/verification/suites/r1-gov-001-c.ts"
       }
     },
     "R1-GOV-001-C/AC-03": {
@@ -11060,7 +11060,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-GOV-001-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-gov-001-c.mjs"
+        "suite": "tools/verification/suites/r1-gov-001-c.ts"
       }
     },
     "R1-GOV-001-C/AC-04": {
@@ -11116,7 +11116,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-GOV-001-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-gov-001-c.mjs"
+        "suite": "tools/verification/suites/r1-gov-001-c.ts"
       }
     },
     "R1-GOV-001-D/AC-01": {
@@ -11144,7 +11144,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-GOV-001-D --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-gov-001-d.mjs"
+        "suite": "tools/verification/suites/r1-gov-001-d.ts"
       }
     },
     "R1-GOV-001-D/AC-02": {
@@ -11172,7 +11172,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-GOV-001-D --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-gov-001-d.mjs"
+        "suite": "tools/verification/suites/r1-gov-001-d.ts"
       }
     },
     "R1-GOV-001-D/AC-03": {
@@ -11200,7 +11200,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-GOV-001-D --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-gov-001-d.mjs"
+        "suite": "tools/verification/suites/r1-gov-001-d.ts"
       }
     },
     "R1-GOV-001-D/AC-04": {
@@ -11228,7 +11228,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-GOV-001-D --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-gov-001-d.mjs"
+        "suite": "tools/verification/suites/r1-gov-001-d.ts"
       }
     },
     "R1-GOV-002-A/AC-01": {
@@ -11266,7 +11266,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-GOV-002-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-gov-002-a.mjs"
+        "suite": "tools/verification/suites/r1-gov-002-a.ts"
       }
     },
     "R1-GOV-002-A/AC-02": {
@@ -11304,7 +11304,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-GOV-002-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-gov-002-a.mjs"
+        "suite": "tools/verification/suites/r1-gov-002-a.ts"
       }
     },
     "R1-GOV-002-A/AC-03": {
@@ -11342,7 +11342,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-GOV-002-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-gov-002-a.mjs"
+        "suite": "tools/verification/suites/r1-gov-002-a.ts"
       }
     },
     "R1-GOV-002-A/AC-04": {
@@ -11380,7 +11380,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-GOV-002-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-gov-002-a.mjs"
+        "suite": "tools/verification/suites/r1-gov-002-a.ts"
       }
     },
     "R1-GOV-002-B/AC-01": {
@@ -11414,7 +11414,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-GOV-002-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-gov-002-b.mjs"
+        "suite": "tools/verification/suites/r1-gov-002-b.ts"
       }
     },
     "R1-GOV-002-B/AC-02": {
@@ -11448,7 +11448,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-GOV-002-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-gov-002-b.mjs"
+        "suite": "tools/verification/suites/r1-gov-002-b.ts"
       }
     },
     "R1-GOV-002-B/AC-03": {
@@ -11482,7 +11482,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-GOV-002-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-gov-002-b.mjs"
+        "suite": "tools/verification/suites/r1-gov-002-b.ts"
       }
     },
     "R1-GOV-002-B/AC-04": {
@@ -11516,7 +11516,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-GOV-002-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-gov-002-b.mjs"
+        "suite": "tools/verification/suites/r1-gov-002-b.ts"
       }
     },
     "R1-GOV-002-C/AC-01": {
@@ -11564,7 +11564,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-GOV-002-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-gov-002-c.mjs"
+        "suite": "tools/verification/suites/r1-gov-002-c.ts"
       }
     },
     "R1-GOV-002-C/AC-02": {
@@ -11612,7 +11612,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-GOV-002-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-gov-002-c.mjs"
+        "suite": "tools/verification/suites/r1-gov-002-c.ts"
       }
     },
     "R1-GOV-002-C/AC-03": {
@@ -11660,7 +11660,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-GOV-002-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-gov-002-c.mjs"
+        "suite": "tools/verification/suites/r1-gov-002-c.ts"
       }
     },
     "R1-GOV-002-C/AC-04": {
@@ -11708,7 +11708,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-GOV-002-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-gov-002-c.mjs"
+        "suite": "tools/verification/suites/r1-gov-002-c.ts"
       }
     },
     "R1-IDA-001-A/AC-01": {
@@ -11744,7 +11744,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-IDA-001-A --contract docs/implementation/queue-contract.json",
         "status": "registered",
-        "suite": "tools/verification/suites/r1-ida-001-a.mjs"
+        "suite": "tools/verification/suites/r1-ida-001-a.ts"
       }
     },
     "R1-IDA-001-A/AC-02": {
@@ -11780,7 +11780,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-IDA-001-A --contract docs/implementation/queue-contract.json",
         "status": "registered",
-        "suite": "tools/verification/suites/r1-ida-001-a.mjs"
+        "suite": "tools/verification/suites/r1-ida-001-a.ts"
       }
     },
     "R1-IDA-001-A/AC-03": {
@@ -11816,7 +11816,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-IDA-001-A --contract docs/implementation/queue-contract.json",
         "status": "registered",
-        "suite": "tools/verification/suites/r1-ida-001-a.mjs"
+        "suite": "tools/verification/suites/r1-ida-001-a.ts"
       }
     },
     "R1-IDA-001-A/AC-04": {
@@ -11852,7 +11852,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-IDA-001-A --contract docs/implementation/queue-contract.json",
         "status": "registered",
-        "suite": "tools/verification/suites/r1-ida-001-a.mjs"
+        "suite": "tools/verification/suites/r1-ida-001-a.ts"
       }
     },
     "R1-IDA-001-B/AC-01": {
@@ -11893,7 +11893,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-IDA-001-B --contract docs/implementation/queue-contract.json",
         "status": "registered",
-        "suite": "tools/verification/suites/r1-ida-001-b.mjs"
+        "suite": "tools/verification/suites/r1-ida-001-b.ts"
       }
     },
     "R1-IDA-001-B/AC-02": {
@@ -11934,7 +11934,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-IDA-001-B --contract docs/implementation/queue-contract.json",
         "status": "registered",
-        "suite": "tools/verification/suites/r1-ida-001-b.mjs"
+        "suite": "tools/verification/suites/r1-ida-001-b.ts"
       }
     },
     "R1-IDA-001-B/AC-03": {
@@ -11975,7 +11975,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-IDA-001-B --contract docs/implementation/queue-contract.json",
         "status": "registered",
-        "suite": "tools/verification/suites/r1-ida-001-b.mjs"
+        "suite": "tools/verification/suites/r1-ida-001-b.ts"
       }
     },
     "R1-IDA-001-B/AC-04": {
@@ -12016,7 +12016,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-IDA-001-B --contract docs/implementation/queue-contract.json",
         "status": "registered",
-        "suite": "tools/verification/suites/r1-ida-001-b.mjs"
+        "suite": "tools/verification/suites/r1-ida-001-b.ts"
       }
     },
     "R1-IDA-001-C/AC-01": {
@@ -12050,7 +12050,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-IDA-001-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-ida-001-c.mjs"
+        "suite": "tools/verification/suites/r1-ida-001-c.ts"
       }
     },
     "R1-IDA-001-C/AC-02": {
@@ -12084,7 +12084,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-IDA-001-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-ida-001-c.mjs"
+        "suite": "tools/verification/suites/r1-ida-001-c.ts"
       }
     },
     "R1-IDA-001-C/AC-03": {
@@ -12118,7 +12118,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-IDA-001-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-ida-001-c.mjs"
+        "suite": "tools/verification/suites/r1-ida-001-c.ts"
       }
     },
     "R1-IDA-001-C/AC-04": {
@@ -12152,7 +12152,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-IDA-001-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-ida-001-c.mjs"
+        "suite": "tools/verification/suites/r1-ida-001-c.ts"
       }
     },
     "R1-IDA-001-D/AC-01": {
@@ -12189,7 +12189,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-IDA-001-D --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-ida-001-d.mjs"
+        "suite": "tools/verification/suites/r1-ida-001-d.ts"
       }
     },
     "R1-IDA-001-D/AC-02": {
@@ -12226,7 +12226,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-IDA-001-D --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-ida-001-d.mjs"
+        "suite": "tools/verification/suites/r1-ida-001-d.ts"
       }
     },
     "R1-IDA-001-D/AC-03": {
@@ -12263,7 +12263,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-IDA-001-D --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-ida-001-d.mjs"
+        "suite": "tools/verification/suites/r1-ida-001-d.ts"
       }
     },
     "R1-IDA-001-D/AC-04": {
@@ -12300,7 +12300,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-IDA-001-D --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-ida-001-d.mjs"
+        "suite": "tools/verification/suites/r1-ida-001-d.ts"
       }
     },
     "R1-IDA-001-E/AC-01": {
@@ -12330,7 +12330,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-IDA-001-E --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-ida-001-e.mjs"
+        "suite": "tools/verification/suites/r1-ida-001-e.ts"
       }
     },
     "R1-IDA-001-E/AC-02": {
@@ -12360,7 +12360,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-IDA-001-E --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-ida-001-e.mjs"
+        "suite": "tools/verification/suites/r1-ida-001-e.ts"
       }
     },
     "R1-IDA-001-E/AC-03": {
@@ -12390,7 +12390,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-IDA-001-E --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-ida-001-e.mjs"
+        "suite": "tools/verification/suites/r1-ida-001-e.ts"
       }
     },
     "R1-IDA-001-E/AC-04": {
@@ -12420,7 +12420,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-IDA-001-E --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-ida-001-e.mjs"
+        "suite": "tools/verification/suites/r1-ida-001-e.ts"
       }
     },
     "R1-IDA-002-A/AC-01": {
@@ -12464,7 +12464,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-IDA-002-A --contract docs/implementation/queue-contract.json",
         "status": "registered",
-        "suite": "tools/verification/suites/r1-ida-002-a.mjs"
+        "suite": "tools/verification/suites/r1-ida-002-a.ts"
       }
     },
     "R1-IDA-002-A/AC-02": {
@@ -12508,7 +12508,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-IDA-002-A --contract docs/implementation/queue-contract.json",
         "status": "registered",
-        "suite": "tools/verification/suites/r1-ida-002-a.mjs"
+        "suite": "tools/verification/suites/r1-ida-002-a.ts"
       }
     },
     "R1-IDA-002-A/AC-03": {
@@ -12552,7 +12552,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-IDA-002-A --contract docs/implementation/queue-contract.json",
         "status": "registered",
-        "suite": "tools/verification/suites/r1-ida-002-a.mjs"
+        "suite": "tools/verification/suites/r1-ida-002-a.ts"
       }
     },
     "R1-IDA-002-A/AC-04": {
@@ -12596,7 +12596,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-IDA-002-A --contract docs/implementation/queue-contract.json",
         "status": "registered",
-        "suite": "tools/verification/suites/r1-ida-002-a.mjs"
+        "suite": "tools/verification/suites/r1-ida-002-a.ts"
       }
     },
     "R1-IDA-002-B/AC-01": {
@@ -12635,7 +12635,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-IDA-002-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-ida-002-b.mjs"
+        "suite": "tools/verification/suites/r1-ida-002-b.ts"
       }
     },
     "R1-IDA-002-B/AC-02": {
@@ -12674,7 +12674,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-IDA-002-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-ida-002-b.mjs"
+        "suite": "tools/verification/suites/r1-ida-002-b.ts"
       }
     },
     "R1-IDA-002-B/AC-03": {
@@ -12713,7 +12713,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-IDA-002-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-ida-002-b.mjs"
+        "suite": "tools/verification/suites/r1-ida-002-b.ts"
       }
     },
     "R1-IDA-002-B/AC-04": {
@@ -12752,7 +12752,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-IDA-002-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-ida-002-b.mjs"
+        "suite": "tools/verification/suites/r1-ida-002-b.ts"
       }
     },
     "R1-PUB-001-A/AC-01": {
@@ -12809,7 +12809,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-PUB-001-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-pub-001-a.mjs"
+        "suite": "tools/verification/suites/r1-pub-001-a.ts"
       }
     },
     "R1-PUB-001-A/AC-02": {
@@ -12866,7 +12866,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-PUB-001-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-pub-001-a.mjs"
+        "suite": "tools/verification/suites/r1-pub-001-a.ts"
       }
     },
     "R1-PUB-001-A/AC-03": {
@@ -12923,7 +12923,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-PUB-001-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-pub-001-a.mjs"
+        "suite": "tools/verification/suites/r1-pub-001-a.ts"
       }
     },
     "R1-PUB-001-A/AC-04": {
@@ -12980,7 +12980,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-PUB-001-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-pub-001-a.mjs"
+        "suite": "tools/verification/suites/r1-pub-001-a.ts"
       }
     },
     "R1-PUB-001-B/AC-01": {
@@ -13008,7 +13008,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-PUB-001-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-pub-001-b.mjs"
+        "suite": "tools/verification/suites/r1-pub-001-b.ts"
       }
     },
     "R1-PUB-001-B/AC-02": {
@@ -13036,7 +13036,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-PUB-001-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-pub-001-b.mjs"
+        "suite": "tools/verification/suites/r1-pub-001-b.ts"
       }
     },
     "R1-PUB-001-B/AC-03": {
@@ -13064,7 +13064,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-PUB-001-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-pub-001-b.mjs"
+        "suite": "tools/verification/suites/r1-pub-001-b.ts"
       }
     },
     "R1-PUB-001-B/AC-04": {
@@ -13092,7 +13092,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-PUB-001-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-pub-001-b.mjs"
+        "suite": "tools/verification/suites/r1-pub-001-b.ts"
       }
     },
     "R1-PUB-001-C/AC-01": {
@@ -13123,7 +13123,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-PUB-001-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-pub-001-c.mjs"
+        "suite": "tools/verification/suites/r1-pub-001-c.ts"
       }
     },
     "R1-PUB-001-C/AC-02": {
@@ -13154,7 +13154,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-PUB-001-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-pub-001-c.mjs"
+        "suite": "tools/verification/suites/r1-pub-001-c.ts"
       }
     },
     "R1-PUB-001-C/AC-03": {
@@ -13185,7 +13185,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-PUB-001-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-pub-001-c.mjs"
+        "suite": "tools/verification/suites/r1-pub-001-c.ts"
       }
     },
     "R1-PUB-001-C/AC-04": {
@@ -13216,7 +13216,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-PUB-001-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-pub-001-c.mjs"
+        "suite": "tools/verification/suites/r1-pub-001-c.ts"
       }
     },
     "R1-REG-001-A/AC-01": {
@@ -13286,7 +13286,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REG-001-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-reg-001-a.mjs"
+        "suite": "tools/verification/suites/r1-reg-001-a.ts"
       }
     },
     "R1-REG-001-A/AC-02": {
@@ -13356,7 +13356,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REG-001-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-reg-001-a.mjs"
+        "suite": "tools/verification/suites/r1-reg-001-a.ts"
       }
     },
     "R1-REG-001-A/AC-03": {
@@ -13426,7 +13426,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REG-001-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-reg-001-a.mjs"
+        "suite": "tools/verification/suites/r1-reg-001-a.ts"
       }
     },
     "R1-REG-001-A/AC-04": {
@@ -13496,7 +13496,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REG-001-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-reg-001-a.mjs"
+        "suite": "tools/verification/suites/r1-reg-001-a.ts"
       }
     },
     "R1-REG-002-A/AC-01": {
@@ -13531,7 +13531,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REG-002-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-reg-002-a.mjs"
+        "suite": "tools/verification/suites/r1-reg-002-a.ts"
       }
     },
     "R1-REG-002-A/AC-02": {
@@ -13566,7 +13566,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REG-002-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-reg-002-a.mjs"
+        "suite": "tools/verification/suites/r1-reg-002-a.ts"
       }
     },
     "R1-REG-002-A/AC-03": {
@@ -13601,7 +13601,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REG-002-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-reg-002-a.mjs"
+        "suite": "tools/verification/suites/r1-reg-002-a.ts"
       }
     },
     "R1-REG-002-A/AC-04": {
@@ -13636,7 +13636,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REG-002-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-reg-002-a.mjs"
+        "suite": "tools/verification/suites/r1-reg-002-a.ts"
       }
     },
     "R1-REG-002-B/AC-01": {
@@ -13677,7 +13677,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REG-002-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-reg-002-b.mjs"
+        "suite": "tools/verification/suites/r1-reg-002-b.ts"
       }
     },
     "R1-REG-002-B/AC-02": {
@@ -13718,7 +13718,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REG-002-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-reg-002-b.mjs"
+        "suite": "tools/verification/suites/r1-reg-002-b.ts"
       }
     },
     "R1-REG-002-B/AC-03": {
@@ -13759,7 +13759,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REG-002-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-reg-002-b.mjs"
+        "suite": "tools/verification/suites/r1-reg-002-b.ts"
       }
     },
     "R1-REG-002-B/AC-04": {
@@ -13800,7 +13800,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REG-002-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-reg-002-b.mjs"
+        "suite": "tools/verification/suites/r1-reg-002-b.ts"
       }
     },
     "R1-REG-003-A/AC-01": {
@@ -13827,7 +13827,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REG-003-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-reg-003-a.mjs"
+        "suite": "tools/verification/suites/r1-reg-003-a.ts"
       }
     },
     "R1-REG-003-A/AC-02": {
@@ -13854,7 +13854,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REG-003-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-reg-003-a.mjs"
+        "suite": "tools/verification/suites/r1-reg-003-a.ts"
       }
     },
     "R1-REG-003-A/AC-03": {
@@ -13881,7 +13881,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REG-003-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-reg-003-a.mjs"
+        "suite": "tools/verification/suites/r1-reg-003-a.ts"
       }
     },
     "R1-REG-003-A/AC-04": {
@@ -13908,7 +13908,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REG-003-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-reg-003-a.mjs"
+        "suite": "tools/verification/suites/r1-reg-003-a.ts"
       }
     },
     "R1-REG-003-B/AC-01": {
@@ -13940,7 +13940,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REG-003-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-reg-003-b.mjs"
+        "suite": "tools/verification/suites/r1-reg-003-b.ts"
       }
     },
     "R1-REG-003-B/AC-02": {
@@ -13972,7 +13972,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REG-003-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-reg-003-b.mjs"
+        "suite": "tools/verification/suites/r1-reg-003-b.ts"
       }
     },
     "R1-REG-003-B/AC-03": {
@@ -14004,7 +14004,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REG-003-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-reg-003-b.mjs"
+        "suite": "tools/verification/suites/r1-reg-003-b.ts"
       }
     },
     "R1-REG-003-B/AC-04": {
@@ -14036,7 +14036,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REG-003-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-reg-003-b.mjs"
+        "suite": "tools/verification/suites/r1-reg-003-b.ts"
       }
     },
     "R1-REG-003-C/AC-01": {
@@ -14069,7 +14069,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REG-003-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-reg-003-c.mjs"
+        "suite": "tools/verification/suites/r1-reg-003-c.ts"
       }
     },
     "R1-REG-003-C/AC-02": {
@@ -14102,7 +14102,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REG-003-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-reg-003-c.mjs"
+        "suite": "tools/verification/suites/r1-reg-003-c.ts"
       }
     },
     "R1-REG-003-C/AC-03": {
@@ -14135,7 +14135,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REG-003-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-reg-003-c.mjs"
+        "suite": "tools/verification/suites/r1-reg-003-c.ts"
       }
     },
     "R1-REG-003-C/AC-04": {
@@ -14168,7 +14168,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REG-003-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-reg-003-c.mjs"
+        "suite": "tools/verification/suites/r1-reg-003-c.ts"
       }
     },
     "R1-REG-004-A/AC-01": {
@@ -14201,7 +14201,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REG-004-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-reg-004-a.mjs"
+        "suite": "tools/verification/suites/r1-reg-004-a.ts"
       }
     },
     "R1-REG-004-A/AC-02": {
@@ -14234,7 +14234,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REG-004-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-reg-004-a.mjs"
+        "suite": "tools/verification/suites/r1-reg-004-a.ts"
       }
     },
     "R1-REG-004-A/AC-03": {
@@ -14267,7 +14267,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REG-004-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-reg-004-a.mjs"
+        "suite": "tools/verification/suites/r1-reg-004-a.ts"
       }
     },
     "R1-REG-004-A/AC-04": {
@@ -14300,7 +14300,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REG-004-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-reg-004-a.mjs"
+        "suite": "tools/verification/suites/r1-reg-004-a.ts"
       }
     },
     "R1-REG-004-B/AC-01": {
@@ -14339,7 +14339,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REG-004-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-reg-004-b.mjs"
+        "suite": "tools/verification/suites/r1-reg-004-b.ts"
       }
     },
     "R1-REG-004-B/AC-02": {
@@ -14378,7 +14378,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REG-004-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-reg-004-b.mjs"
+        "suite": "tools/verification/suites/r1-reg-004-b.ts"
       }
     },
     "R1-REG-004-B/AC-03": {
@@ -14417,7 +14417,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REG-004-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-reg-004-b.mjs"
+        "suite": "tools/verification/suites/r1-reg-004-b.ts"
       }
     },
     "R1-REG-004-B/AC-04": {
@@ -14456,7 +14456,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REG-004-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-reg-004-b.mjs"
+        "suite": "tools/verification/suites/r1-reg-004-b.ts"
       }
     },
     "R1-REG-004-C/AC-01": {
@@ -14502,7 +14502,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REG-004-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-reg-004-c.mjs"
+        "suite": "tools/verification/suites/r1-reg-004-c.ts"
       }
     },
     "R1-REG-004-C/AC-02": {
@@ -14548,7 +14548,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REG-004-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-reg-004-c.mjs"
+        "suite": "tools/verification/suites/r1-reg-004-c.ts"
       }
     },
     "R1-REG-004-C/AC-03": {
@@ -14594,7 +14594,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REG-004-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-reg-004-c.mjs"
+        "suite": "tools/verification/suites/r1-reg-004-c.ts"
       }
     },
     "R1-REG-004-C/AC-04": {
@@ -14640,7 +14640,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REG-004-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-reg-004-c.mjs"
+        "suite": "tools/verification/suites/r1-reg-004-c.ts"
       }
     },
     "R1-REG-004-D/AC-01": {
@@ -14682,7 +14682,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REG-004-D --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-reg-004-d.mjs"
+        "suite": "tools/verification/suites/r1-reg-004-d.ts"
       }
     },
     "R1-REG-004-D/AC-02": {
@@ -14724,7 +14724,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REG-004-D --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-reg-004-d.mjs"
+        "suite": "tools/verification/suites/r1-reg-004-d.ts"
       }
     },
     "R1-REG-004-D/AC-03": {
@@ -14766,7 +14766,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REG-004-D --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-reg-004-d.mjs"
+        "suite": "tools/verification/suites/r1-reg-004-d.ts"
       }
     },
     "R1-REG-004-D/AC-04": {
@@ -14808,7 +14808,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REG-004-D --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-reg-004-d.mjs"
+        "suite": "tools/verification/suites/r1-reg-004-d.ts"
       }
     },
     "R1-REL-001-A/AC-01": {
@@ -14868,7 +14868,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REL-001-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-rel-001-a.mjs"
+        "suite": "tools/verification/suites/r1-rel-001-a.ts"
       }
     },
     "R1-REL-001-A/AC-02": {
@@ -14928,7 +14928,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REL-001-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-rel-001-a.mjs"
+        "suite": "tools/verification/suites/r1-rel-001-a.ts"
       }
     },
     "R1-REL-001-A/AC-03": {
@@ -14988,7 +14988,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REL-001-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-rel-001-a.mjs"
+        "suite": "tools/verification/suites/r1-rel-001-a.ts"
       }
     },
     "R1-REL-001-A/AC-04": {
@@ -15048,7 +15048,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REL-001-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-rel-001-a.mjs"
+        "suite": "tools/verification/suites/r1-rel-001-a.ts"
       }
     },
     "R1-REL-001-B/AC-01": {
@@ -15079,7 +15079,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REL-001-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-rel-001-b.mjs"
+        "suite": "tools/verification/suites/r1-rel-001-b.ts"
       }
     },
     "R1-REL-001-B/AC-02": {
@@ -15110,7 +15110,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REL-001-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-rel-001-b.mjs"
+        "suite": "tools/verification/suites/r1-rel-001-b.ts"
       }
     },
     "R1-REL-001-B/AC-03": {
@@ -15141,7 +15141,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REL-001-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-rel-001-b.mjs"
+        "suite": "tools/verification/suites/r1-rel-001-b.ts"
       }
     },
     "R1-REL-001-B/AC-04": {
@@ -15172,7 +15172,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REL-001-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-rel-001-b.mjs"
+        "suite": "tools/verification/suites/r1-rel-001-b.ts"
       }
     },
     "R1-REL-001-C/AC-01": {
@@ -15203,7 +15203,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REL-001-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-rel-001-c.mjs"
+        "suite": "tools/verification/suites/r1-rel-001-c.ts"
       }
     },
     "R1-REL-001-C/AC-02": {
@@ -15234,7 +15234,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REL-001-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-rel-001-c.mjs"
+        "suite": "tools/verification/suites/r1-rel-001-c.ts"
       }
     },
     "R1-REL-001-C/AC-03": {
@@ -15265,7 +15265,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REL-001-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-rel-001-c.mjs"
+        "suite": "tools/verification/suites/r1-rel-001-c.ts"
       }
     },
     "R1-REL-001-C/AC-04": {
@@ -15296,7 +15296,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REL-001-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-rel-001-c.mjs"
+        "suite": "tools/verification/suites/r1-rel-001-c.ts"
       }
     },
     "R1-REL-002-A/AC-01": {
@@ -15323,7 +15323,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REL-002-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-rel-002-a.mjs"
+        "suite": "tools/verification/suites/r1-rel-002-a.ts"
       }
     },
     "R1-REL-002-A/AC-02": {
@@ -15350,7 +15350,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REL-002-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-rel-002-a.mjs"
+        "suite": "tools/verification/suites/r1-rel-002-a.ts"
       }
     },
     "R1-REL-002-A/AC-03": {
@@ -15377,7 +15377,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REL-002-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-rel-002-a.mjs"
+        "suite": "tools/verification/suites/r1-rel-002-a.ts"
       }
     },
     "R1-REL-002-A/AC-04": {
@@ -15404,7 +15404,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REL-002-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-rel-002-a.mjs"
+        "suite": "tools/verification/suites/r1-rel-002-a.ts"
       }
     },
     "R1-REL-002-B/AC-01": {
@@ -15431,7 +15431,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REL-002-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-rel-002-b.mjs"
+        "suite": "tools/verification/suites/r1-rel-002-b.ts"
       }
     },
     "R1-REL-002-B/AC-02": {
@@ -15458,7 +15458,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REL-002-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-rel-002-b.mjs"
+        "suite": "tools/verification/suites/r1-rel-002-b.ts"
       }
     },
     "R1-REL-002-B/AC-03": {
@@ -15485,7 +15485,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REL-002-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-rel-002-b.mjs"
+        "suite": "tools/verification/suites/r1-rel-002-b.ts"
       }
     },
     "R1-REL-002-B/AC-04": {
@@ -15512,7 +15512,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REL-002-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-rel-002-b.mjs"
+        "suite": "tools/verification/suites/r1-rel-002-b.ts"
       }
     },
     "R1-REL-002-C/AC-01": {
@@ -15539,7 +15539,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REL-002-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-rel-002-c.mjs"
+        "suite": "tools/verification/suites/r1-rel-002-c.ts"
       }
     },
     "R1-REL-002-C/AC-02": {
@@ -15566,7 +15566,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REL-002-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-rel-002-c.mjs"
+        "suite": "tools/verification/suites/r1-rel-002-c.ts"
       }
     },
     "R1-REL-002-C/AC-03": {
@@ -15593,7 +15593,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REL-002-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-rel-002-c.mjs"
+        "suite": "tools/verification/suites/r1-rel-002-c.ts"
       }
     },
     "R1-REL-002-C/AC-04": {
@@ -15620,7 +15620,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REL-002-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-rel-002-c.mjs"
+        "suite": "tools/verification/suites/r1-rel-002-c.ts"
       }
     },
     "R1-REL-002-D/AC-01": {
@@ -15647,7 +15647,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REL-002-D --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-rel-002-d.mjs"
+        "suite": "tools/verification/suites/r1-rel-002-d.ts"
       }
     },
     "R1-REL-002-D/AC-02": {
@@ -15674,7 +15674,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REL-002-D --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-rel-002-d.mjs"
+        "suite": "tools/verification/suites/r1-rel-002-d.ts"
       }
     },
     "R1-REL-002-D/AC-03": {
@@ -15701,7 +15701,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REL-002-D --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-rel-002-d.mjs"
+        "suite": "tools/verification/suites/r1-rel-002-d.ts"
       }
     },
     "R1-REL-002-D/AC-04": {
@@ -15728,7 +15728,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REL-002-D --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-rel-002-d.mjs"
+        "suite": "tools/verification/suites/r1-rel-002-d.ts"
       }
     },
     "R1-REL-002-E/AC-01": {
@@ -15755,7 +15755,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REL-002-E --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-rel-002-e.mjs"
+        "suite": "tools/verification/suites/r1-rel-002-e.ts"
       }
     },
     "R1-REL-002-E/AC-02": {
@@ -15782,7 +15782,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REL-002-E --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-rel-002-e.mjs"
+        "suite": "tools/verification/suites/r1-rel-002-e.ts"
       }
     },
     "R1-REL-002-E/AC-03": {
@@ -15809,7 +15809,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REL-002-E --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-rel-002-e.mjs"
+        "suite": "tools/verification/suites/r1-rel-002-e.ts"
       }
     },
     "R1-REL-002-E/AC-04": {
@@ -15836,7 +15836,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REL-002-E --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-rel-002-e.mjs"
+        "suite": "tools/verification/suites/r1-rel-002-e.ts"
       }
     },
     "R1-REL-003-A/AC-01": {
@@ -15862,7 +15862,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REL-003-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-rel-003-a.mjs"
+        "suite": "tools/verification/suites/r1-rel-003-a.ts"
       }
     },
     "R1-REL-003-A/AC-02": {
@@ -15888,7 +15888,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REL-003-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-rel-003-a.mjs"
+        "suite": "tools/verification/suites/r1-rel-003-a.ts"
       }
     },
     "R1-REL-003-A/AC-03": {
@@ -15914,7 +15914,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REL-003-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-rel-003-a.mjs"
+        "suite": "tools/verification/suites/r1-rel-003-a.ts"
       }
     },
     "R1-REL-003-A/AC-04": {
@@ -15940,7 +15940,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REL-003-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-rel-003-a.mjs"
+        "suite": "tools/verification/suites/r1-rel-003-a.ts"
       }
     },
     "R1-REL-003-B/AC-01": {
@@ -15966,7 +15966,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REL-003-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-rel-003-b.mjs"
+        "suite": "tools/verification/suites/r1-rel-003-b.ts"
       }
     },
     "R1-REL-003-B/AC-02": {
@@ -15992,7 +15992,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REL-003-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-rel-003-b.mjs"
+        "suite": "tools/verification/suites/r1-rel-003-b.ts"
       }
     },
     "R1-REL-003-B/AC-03": {
@@ -16018,7 +16018,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REL-003-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-rel-003-b.mjs"
+        "suite": "tools/verification/suites/r1-rel-003-b.ts"
       }
     },
     "R1-REL-003-B/AC-04": {
@@ -16044,7 +16044,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-REL-003-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-rel-003-b.mjs"
+        "suite": "tools/verification/suites/r1-rel-003-b.ts"
       }
     },
     "R1-SCH-001-A/AC-01": {
@@ -16084,7 +16084,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-SCH-001-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-sch-001-a.mjs"
+        "suite": "tools/verification/suites/r1-sch-001-a.ts"
       }
     },
     "R1-SCH-001-A/AC-02": {
@@ -16124,7 +16124,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-SCH-001-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-sch-001-a.mjs"
+        "suite": "tools/verification/suites/r1-sch-001-a.ts"
       }
     },
     "R1-SCH-001-A/AC-03": {
@@ -16164,7 +16164,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-SCH-001-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-sch-001-a.mjs"
+        "suite": "tools/verification/suites/r1-sch-001-a.ts"
       }
     },
     "R1-SCH-001-A/AC-04": {
@@ -16204,7 +16204,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-SCH-001-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-sch-001-a.mjs"
+        "suite": "tools/verification/suites/r1-sch-001-a.ts"
       }
     },
     "R1-SCH-001-B/AC-01": {
@@ -16252,7 +16252,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-SCH-001-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-sch-001-b.mjs"
+        "suite": "tools/verification/suites/r1-sch-001-b.ts"
       }
     },
     "R1-SCH-001-B/AC-02": {
@@ -16300,7 +16300,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-SCH-001-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-sch-001-b.mjs"
+        "suite": "tools/verification/suites/r1-sch-001-b.ts"
       }
     },
     "R1-SCH-001-B/AC-03": {
@@ -16348,7 +16348,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-SCH-001-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-sch-001-b.mjs"
+        "suite": "tools/verification/suites/r1-sch-001-b.ts"
       }
     },
     "R1-SCH-001-B/AC-04": {
@@ -16396,7 +16396,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-SCH-001-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-sch-001-b.mjs"
+        "suite": "tools/verification/suites/r1-sch-001-b.ts"
       }
     },
     "R1-SCH-001-C/AC-01": {
@@ -16426,7 +16426,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-SCH-001-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-sch-001-c.mjs"
+        "suite": "tools/verification/suites/r1-sch-001-c.ts"
       }
     },
     "R1-SCH-001-C/AC-02": {
@@ -16456,7 +16456,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-SCH-001-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-sch-001-c.mjs"
+        "suite": "tools/verification/suites/r1-sch-001-c.ts"
       }
     },
     "R1-SCH-001-C/AC-03": {
@@ -16486,7 +16486,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-SCH-001-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-sch-001-c.mjs"
+        "suite": "tools/verification/suites/r1-sch-001-c.ts"
       }
     },
     "R1-SCH-001-C/AC-04": {
@@ -16516,7 +16516,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-SCH-001-C --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-sch-001-c.mjs"
+        "suite": "tools/verification/suites/r1-sch-001-c.ts"
       }
     },
     "R1-SCH-002-A/AC-01": {
@@ -16551,7 +16551,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-SCH-002-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-sch-002-a.mjs"
+        "suite": "tools/verification/suites/r1-sch-002-a.ts"
       }
     },
     "R1-SCH-002-A/AC-02": {
@@ -16586,7 +16586,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-SCH-002-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-sch-002-a.mjs"
+        "suite": "tools/verification/suites/r1-sch-002-a.ts"
       }
     },
     "R1-SCH-002-A/AC-03": {
@@ -16621,7 +16621,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-SCH-002-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-sch-002-a.mjs"
+        "suite": "tools/verification/suites/r1-sch-002-a.ts"
       }
     },
     "R1-SCH-002-A/AC-04": {
@@ -16656,7 +16656,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-SCH-002-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-sch-002-a.mjs"
+        "suite": "tools/verification/suites/r1-sch-002-a.ts"
       }
     },
     "R1-SCH-002-B/AC-01": {
@@ -16692,7 +16692,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-SCH-002-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-sch-002-b.mjs"
+        "suite": "tools/verification/suites/r1-sch-002-b.ts"
       }
     },
     "R1-SCH-002-B/AC-02": {
@@ -16728,7 +16728,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-SCH-002-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-sch-002-b.mjs"
+        "suite": "tools/verification/suites/r1-sch-002-b.ts"
       }
     },
     "R1-SCH-002-B/AC-03": {
@@ -16764,7 +16764,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-SCH-002-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-sch-002-b.mjs"
+        "suite": "tools/verification/suites/r1-sch-002-b.ts"
       }
     },
     "R1-SCH-002-B/AC-04": {
@@ -16800,7 +16800,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-SCH-002-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-sch-002-b.mjs"
+        "suite": "tools/verification/suites/r1-sch-002-b.ts"
       }
     },
     "R1-TRN-001-A/AC-01": {
@@ -16850,7 +16850,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-TRN-001-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-trn-001-a.mjs"
+        "suite": "tools/verification/suites/r1-trn-001-a.ts"
       }
     },
     "R1-TRN-001-A/AC-02": {
@@ -16900,7 +16900,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-TRN-001-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-trn-001-a.mjs"
+        "suite": "tools/verification/suites/r1-trn-001-a.ts"
       }
     },
     "R1-TRN-001-A/AC-03": {
@@ -16950,7 +16950,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-TRN-001-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-trn-001-a.mjs"
+        "suite": "tools/verification/suites/r1-trn-001-a.ts"
       }
     },
     "R1-TRN-001-A/AC-04": {
@@ -17000,7 +17000,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-TRN-001-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-trn-001-a.mjs"
+        "suite": "tools/verification/suites/r1-trn-001-a.ts"
       }
     },
     "R1-TRN-001-B/AC-01": {
@@ -17035,7 +17035,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-TRN-001-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-trn-001-b.mjs"
+        "suite": "tools/verification/suites/r1-trn-001-b.ts"
       }
     },
     "R1-TRN-001-B/AC-02": {
@@ -17070,7 +17070,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-TRN-001-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-trn-001-b.mjs"
+        "suite": "tools/verification/suites/r1-trn-001-b.ts"
       }
     },
     "R1-TRN-001-B/AC-03": {
@@ -17105,7 +17105,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-TRN-001-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-trn-001-b.mjs"
+        "suite": "tools/verification/suites/r1-trn-001-b.ts"
       }
     },
     "R1-TRN-001-B/AC-04": {
@@ -17140,7 +17140,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-TRN-001-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-trn-001-b.mjs"
+        "suite": "tools/verification/suites/r1-trn-001-b.ts"
       }
     },
     "R1-TRN-002-A/AC-01": {
@@ -17173,7 +17173,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-TRN-002-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-trn-002-a.mjs"
+        "suite": "tools/verification/suites/r1-trn-002-a.ts"
       }
     },
     "R1-TRN-002-A/AC-02": {
@@ -17206,7 +17206,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-TRN-002-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-trn-002-a.mjs"
+        "suite": "tools/verification/suites/r1-trn-002-a.ts"
       }
     },
     "R1-TRN-002-A/AC-03": {
@@ -17239,7 +17239,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-TRN-002-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-trn-002-a.mjs"
+        "suite": "tools/verification/suites/r1-trn-002-a.ts"
       }
     },
     "R1-TRN-002-A/AC-04": {
@@ -17272,7 +17272,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-TRN-002-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-trn-002-a.mjs"
+        "suite": "tools/verification/suites/r1-trn-002-a.ts"
       }
     },
     "R1-TRN-002-B/AC-01": {
@@ -17298,7 +17298,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-TRN-002-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-trn-002-b.mjs"
+        "suite": "tools/verification/suites/r1-trn-002-b.ts"
       }
     },
     "R1-TRN-002-B/AC-02": {
@@ -17324,7 +17324,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-TRN-002-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-trn-002-b.mjs"
+        "suite": "tools/verification/suites/r1-trn-002-b.ts"
       }
     },
     "R1-TRN-002-B/AC-03": {
@@ -17350,7 +17350,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-TRN-002-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-trn-002-b.mjs"
+        "suite": "tools/verification/suites/r1-trn-002-b.ts"
       }
     },
     "R1-TRN-002-B/AC-04": {
@@ -17376,7 +17376,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-TRN-002-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-trn-002-b.mjs"
+        "suite": "tools/verification/suites/r1-trn-002-b.ts"
       }
     },
     "R1-TRN-003-A/AC-01": {
@@ -17413,7 +17413,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-TRN-003-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-trn-003-a.mjs"
+        "suite": "tools/verification/suites/r1-trn-003-a.ts"
       }
     },
     "R1-TRN-003-A/AC-02": {
@@ -17450,7 +17450,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-TRN-003-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-trn-003-a.mjs"
+        "suite": "tools/verification/suites/r1-trn-003-a.ts"
       }
     },
     "R1-TRN-003-A/AC-03": {
@@ -17487,7 +17487,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-TRN-003-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-trn-003-a.mjs"
+        "suite": "tools/verification/suites/r1-trn-003-a.ts"
       }
     },
     "R1-TRN-003-A/AC-04": {
@@ -17524,7 +17524,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-TRN-003-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-trn-003-a.mjs"
+        "suite": "tools/verification/suites/r1-trn-003-a.ts"
       }
     },
     "R1-TRN-003-B/AC-01": {
@@ -17558,7 +17558,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-TRN-003-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-trn-003-b.mjs"
+        "suite": "tools/verification/suites/r1-trn-003-b.ts"
       }
     },
     "R1-TRN-003-B/AC-02": {
@@ -17592,7 +17592,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-TRN-003-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-trn-003-b.mjs"
+        "suite": "tools/verification/suites/r1-trn-003-b.ts"
       }
     },
     "R1-TRN-003-B/AC-03": {
@@ -17626,7 +17626,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-TRN-003-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-trn-003-b.mjs"
+        "suite": "tools/verification/suites/r1-trn-003-b.ts"
       }
     },
     "R1-TRN-003-B/AC-04": {
@@ -17660,7 +17660,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-TRN-003-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-trn-003-b.mjs"
+        "suite": "tools/verification/suites/r1-trn-003-b.ts"
       }
     },
     "R1-TRN-004-A/AC-01": {
@@ -17724,7 +17724,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-TRN-004-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-trn-004-a.mjs"
+        "suite": "tools/verification/suites/r1-trn-004-a.ts"
       }
     },
     "R1-TRN-004-A/AC-02": {
@@ -17788,7 +17788,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-TRN-004-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-trn-004-a.mjs"
+        "suite": "tools/verification/suites/r1-trn-004-a.ts"
       }
     },
     "R1-TRN-004-A/AC-03": {
@@ -17852,7 +17852,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-TRN-004-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-trn-004-a.mjs"
+        "suite": "tools/verification/suites/r1-trn-004-a.ts"
       }
     },
     "R1-TRN-004-A/AC-04": {
@@ -17916,7 +17916,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-TRN-004-A --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-trn-004-a.mjs"
+        "suite": "tools/verification/suites/r1-trn-004-a.ts"
       }
     },
     "R1-TRN-004-B/AC-01": {
@@ -17951,7 +17951,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-TRN-004-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-trn-004-b.mjs"
+        "suite": "tools/verification/suites/r1-trn-004-b.ts"
       }
     },
     "R1-TRN-004-B/AC-02": {
@@ -17986,7 +17986,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-TRN-004-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-trn-004-b.mjs"
+        "suite": "tools/verification/suites/r1-trn-004-b.ts"
       }
     },
     "R1-TRN-004-B/AC-03": {
@@ -18021,7 +18021,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-TRN-004-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-trn-004-b.mjs"
+        "suite": "tools/verification/suites/r1-trn-004-b.ts"
       }
     },
     "R1-TRN-004-B/AC-04": {
@@ -18056,7 +18056,7 @@
         "checkId": "item",
         "command": "pnpm verify:item --id R1-TRN-004-B --contract docs/implementation/queue-contract.json",
         "status": "pending",
-        "suite": "tools/verification/suites/r1-trn-004-b.mjs"
+        "suite": "tools/verification/suites/r1-trn-004-b.ts"
       }
     }
   },

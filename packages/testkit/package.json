@@ -18,10 +18,10 @@
   },
   "dependencies": {
     "@docket/database": "workspace:*",
-    "@testcontainers/postgresql": "12.1.0",
+    "@testcontainers/postgresql": "12.2.3",
     "@docket/runtime": "workspace:*"
   },
   "devDependencies": {
-    "vitest": "4.1.11"
+    "vitest": "4.1.12"
   }
 }

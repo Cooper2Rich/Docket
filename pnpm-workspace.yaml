@@ -14,7 +14,20 @@ catalog:
   react-dom: 19.3.0
 
 overrides:
-  smol-toml: 1.7.1
+  "@vercel/static-config>ajv": 8.18.0
+  "brace-expansion@1": 1.1.21
+  "brace-expansion@5": 5.0.12
+  "cross-spawn@7": 7.1.2
+  "fast-uri@3": 3.1.9
+  "fast-uri@4": 4.2.3
+  "ip-address@10": 10.7.4
+  "nx>minimatch": 11.0.13
+  smol-toml: 1.9.1
+  source-map-js: 1.2.2
+  "systeminformation@5": 5.33.16
+  "undici@7": 7.30.5
+  "vite-node>vite": 7.3.7
+  "ws@8": 8.23.0
 
 minimumReleaseAgeExclude:
   - "@clerk/backend@3.19.0"
@@ -22,3 +35,6 @@ minimumReleaseAgeExclude:
   - "@clerk/react-router@3.6.25"
   - "@clerk/react@6.17.0"
   - "@clerk/shared@4.34.0"
+  # The patched Testcontainers release removes the vulnerable glob dependency.
+  - "@testcontainers/postgresql@12.2.3"
+  - "testcontainers@12.2.3"

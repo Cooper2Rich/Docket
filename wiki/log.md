@@ -2179,3 +2179,11 @@ The owner confirmed the prior process interruption was intentional maintenance, 
 ## [2026-09-26] checkpoint | Active Role Context local candidate
 
 Completed the bounded local `R1-IDA-002-A` candidate: authoritative tab-scoped role and scope selection, current-grant enforcement, safe remembered restoration and deep links, atomic switch/leave invalidation, fresh one-use Clerk reverification for sensitive entry, and durable minimized privileged-restoration alerts with retry and termination control. Its migration, generated API/client contracts, PostgreSQL store, worker and real responsive selector journey are registered against the exact four-criterion contract. The raw suite passes 27 assertions with zero skipped, including isolated PostgreSQL and nine browser scenarios, and the repository check passes. The external controller prepared only the provisional `controller-must-confirm-integration` graph transition; commit, actual-PR exact-head evidence, all eleven hosted contexts and protected integration remain. Governing product sources and immutable raw evidence are unchanged; the dependent leaf has not started.
+
+## [2026-12-15] checkpoint | TypeScript migration
+
+Converted the JavaScript tools, tests, and ESLint configuration to TypeScript. Node.js 24 runs the tools directly. The repository check includes the root TypeScript project. See [[repository-navigation]] for the paths and command.
+
+## [2026-12-15] checkpoint | Dependency security updates
+
+Updated direct and indirect dependencies to fix the findings in the dependency audit. The full audit reported zero findings. The patched Testcontainers release removes the vulnerable Glob dependency. The workspace lists two exact release-age exceptions for that release.
