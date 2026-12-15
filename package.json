@@ -10,7 +10,7 @@
   "scripts": {
     "build": "node tools/run-check.ts build pnpm exec nx run-many -t build --all",
     "check": "node tools/run-check.ts check pnpm run check:workspace",
-    "check:workspace": "pnpm run format:check && pnpm exec tsc --noEmit && pnpm exec nx run-many -t typecheck --all && pnpm exec eslint --flag unstable_native_nodejs_ts_config apps packages tools \"*.{ts,mts}\" && node tools/check-boundaries.ts && pnpm migration:check",
+    "check:workspace": "pnpm run format:check && pnpm exec nx run-many -t typecheck --all && pnpm exec tsc --noEmit && pnpm exec eslint --flag unstable_native_nodejs_ts_config apps packages tools \"*.{ts,mts}\" && node tools/check-boundaries.ts && pnpm migration:check",
     "format:check": "prettier --check \"{apps,packages,tools}/**/*.{css,json,ts,tsx}\" \"*.{json,mts,ts,yaml}\"",
     "test:unit": "node tools/run-check.ts unit pnpm run test:unit:workspace",
     "test:unit:workspace": "pnpm exec nx run-many -t build --all && pnpm exec vitest run --reporter=verbose",
